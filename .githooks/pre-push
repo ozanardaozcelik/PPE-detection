@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# KKD projesi push koruması — kurallar: mds/githubpush.md
+
+benim_branch=$(git config --get kkd.branch)
+uye_branchleri="ozan-dev eralp-dev yakup-dev"
+
+if [ -z "$benim_branch" ]; then
+    echo "❌ Branch eşlemesi yok. Önce şunu çalıştır: bash scripts/kurulum.sh" >&2
+    exit 1
+fi
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+    hedef=${remote_ref#refs/heads/}
+
+    case "$hedef" in
+        main|dev)
+            if [ "$KKD_IZIN" != "$hedef" ]; then
+                echo "❌ '$hedef' branch'ine doğrudan push engellendi." >&2
+                echo "   Kendi branch'in: $benim_branch  →  git push origin $benim_branch" >&2
+                echo "   Gerçekten '$hedef' branch'ine pushlamak istiyorsan: KKD_IZIN=$hedef git push origin $hedef" >&2
+                exit 1
+            fi
+            ;;
+        *)
+            for b in $uye_branchleri; do
+                if [ "$hedef" = "$b" ] && [ "$hedef" != "$benim_branch" ]; then
+                    echo "❌ '$hedef' başka bir üyenin branch'i. Sen sadece '$benim_branch' branch'ine pushlayabilirsin." >&2
+                    exit 1
+                fi
+            done
+            ;;
+    esac
+done
+
+exit 0

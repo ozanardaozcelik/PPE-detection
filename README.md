@@ -4,6 +4,16 @@ Görüntü işleme ve derin öğrenme kullanarak çalışanların baret, yelek, 
 
 > Durum: **Planlama aşaması.** Ayrıntılar için [docs/YOL_HARITASI.md](docs/YOL_HARITASI.md).
 
+## 🚀 Başlarken
+
+```bash
+git clone https://github.com/ozanardaozcelik/PPE-detection.git
+cd PPE-detection
+bash scripts/kurulum.sh   # hesabını algılar, kendi branch'ine geçirir
+```
+
+Branch yapısı ve push kuralları: [mds/githubpush.md](mds/githubpush.md)
+
 ## 👥 Ekip
 
 | Ad Soyad | Öğrenci No |
