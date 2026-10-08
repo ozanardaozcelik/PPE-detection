@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Veri ve model çıktıları (büyük dosyalar repoya girmez)
+data/raw/
+data/processed/
+runs/
+*.pt
+*.onnx
+*.torchscript
+
+# Gizli bilgiler
+.env
+*.db
+
+.DS_Store
