@@ -2,7 +2,16 @@
 
 Görüntü işleme ve derin öğrenme kullanarak çalışanların baret, yelek, eldiven ve maske kullanımını gerçek zamanlı tespit eden, ihlalleri kaydeden sistem.
 
-> Durum: **Planlama aşaması.** Ayrıntılar için [docs/YOL_HARITASI.md](docs/YOL_HARITASI.md).
+> Durum: **Referans model ile webcam demosu çalışıyor.** Yol haritası: [docs/YOL_HARITASI.md](docs/YOL_HARITASI.md) · Ekipman ve referans: [docs/EKIPMAN_VE_REFERANS.md](docs/EKIPMAN_VE_REFERANS.md)
+
+## ▶️ Hızlı Demo
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python uygulama/webcam_demo.py
+```
+
+![Demo çıktısı](docs/referans/demo_cikti.jpg)
 
 ## 🚀 Başlarken
 
@@ -24,6 +33,6 @@ Branch yapısı ve push kuralları: [mds/githubpush.md](mds/githubpush.md)
 
 ## 📚 Referans
 
-Bu proje, aşağıdaki çalışmanın amacı ve mimarisi örnek alınarak sıfırdan geliştirilmektedir:
+Bu proje, aşağıdaki çalışmanın amacı ve mimarisi örnek alınarak geliştirilmektedir. `modeller/referans/` altındaki eğitilmiş modeller bu çalışmaya aittir:
 
 - Atik, E., Semerci, S., Çetinbaş, Ö. — *Kişisel Koruyucu Donanım Tespit Sistemi*, Marmara Üniversitesi Bitirme Projesi, 2025. https://github.com/smhsmrc/170422824_Semih_Semerci_PPE-Detection

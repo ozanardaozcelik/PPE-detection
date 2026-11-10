@@ -11,6 +11,7 @@ runs/
 *.pt
 *.onnx
 *.torchscript
+!modeller/referans/*.torchscript
 
 # Gizli bilgiler
 .env
