@@ -1,8 +1,10 @@
 # KKD tespiti — basit webcam / görüntü / video demosu
-# Model: referans projenin (Semih Semerci) YOLOv5 TorchScript modeli
+# Model: kendi YOLO26 modelimiz (.pt) ya da referans projenin YOLOv5 TorchScript modeli
 # Kullanım:
-#   python uygulama/webcam_demo.py                 # varsayılan webcam (0)
-#   python uygulama/webcam_demo.py --kaynak 1      # ikinci kamera
+#   python uygulama/webcam_demo.py                                  # varsayılan webcam (0)
+#   python uygulama/webcam_demo.py --kaynak 1                       # ikinci kamera
+#   python uygulama/webcam_demo.py --model modeller/referans/ppe_detection.torchscript
+#   python uygulama/webcam_demo.py --zorunlu kask,yelek,maske,eldiven
 #   python uygulama/webcam_demo.py --kaynak foto.jpg --cikti sonuc.jpg
 # Tuşlar: q = çıkış, s = ekran görüntüsü kaydet
 
@@ -19,7 +21,9 @@ import torchvision
 warnings.filterwarnings("ignore", category=FutureWarning)
 
 KOK = Path(__file__).resolve().parent.parent
-VARSAYILAN_MODEL = KOK / "modeller" / "referans" / "ppe_detection.torchscript"
+REFERANS_MODEL = KOK / "modeller" / "referans" / "ppe_detection.torchscript"
+KENDI_MODEL = KOK / "modeller" / "kkd_yolo26s_sh17.pt"
+VARSAYILAN_MODEL = KENDI_MODEL if KENDI_MODEL.exists() else REFERANS_MODEL
 
 SINIFLAR = ["gloves", "helmet", "human", "mask", "vest"]
 TR_AD = {"gloves": "Eldiven", "helmet": "Kask", "human": "Kisi", "mask": "Maske", "vest": "Yelek"}
@@ -30,11 +34,15 @@ RENK = {
     "mask": (230, 230, 230),
     "vest": (0, 200, 255),
 }
-KKD = ["helmet", "vest", "gloves", "mask"]
+TR_KOD = {"kask": "helmet", "yelek": "vest", "maske": "mask", "eldiven": "gloves"}
+KKD = ["helmet", "vest", "mask"]
 GIRIS = 640
 
 
 def model_yukle(yol, cihaz):
+    if str(yol).endswith(".pt"):
+        from ultralytics import YOLO
+        return YOLO(str(yol))
     model = torch.jit.load(str(yol), map_location=cihaz).eval()
     with torch.no_grad():
         model(torch.zeros(1, 3, GIRIS, GIRIS, device=cihaz))
@@ -42,6 +50,10 @@ def model_yukle(yol, cihaz):
 
 
 def tespit_et(model, kare, cihaz, guven=0.4, iou=0.45):
+    if not isinstance(model, torch.jit.ScriptModule):
+        r = model.predict(kare, conf=guven, iou=iou, imgsz=GIRIS, device=cihaz, verbose=False)[0]
+        return [(r.names[int(c)], float(s), b) for c, s, b in
+                zip(r.boxes.cls.tolist(), r.boxes.conf.tolist(), r.boxes.xyxy.round().int().cpu().numpy())]
     h, w = kare.shape[:2]
     x = cv2.resize(kare, (GIRIS, GIRIS))[:, :, ::-1].copy()
     t = torch.from_numpy(x).to(cihaz).permute(2, 0, 1)[None].float() / 255.0
@@ -102,9 +114,11 @@ def main():
     ap.add_argument("--kaynak", default="0", help="kamera no, video ya da görüntü dosyası")
     ap.add_argument("--model", default=str(VARSAYILAN_MODEL))
     ap.add_argument("--guven", type=float, default=0.4)
+    ap.add_argument("--zorunlu", default="kask,yelek,maske", help="kontrol edilecek KKD'ler: kask,yelek,maske,eldiven")
     ap.add_argument("--cihaz", default="cuda" if torch.cuda.is_available() else "cpu")
     ap.add_argument("--cikti", help="görüntü girişinde sonucu bu dosyaya kaydet (pencere açmaz)")
     a = ap.parse_args()
+    KKD[:] = [TR_KOD[k.strip()] for k in a.zorunlu.split(",") if k.strip()]
 
     model = model_yukle(a.model, a.cihaz)
     print(f"Model yüklendi ({a.cihaz}): {a.model}")

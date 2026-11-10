@@ -12,6 +12,7 @@ runs/
 *.onnx
 *.torchscript
 !modeller/referans/*.torchscript
+!modeller/kkd_*.pt
 
 # Gizli bilgiler
 .env

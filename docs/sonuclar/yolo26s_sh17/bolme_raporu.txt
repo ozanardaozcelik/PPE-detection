@@ -1,0 +1,8 @@
+Toplam görsel: 8099
+Grup sayısı: 2205 (en büyük 133 görsel)
+Görsel benzerlikle birleştirilen ek grup: 4
+
+bölüm   görsel  gloves  helmet   human    mask    vest
+train     5669    1953     649    9661     469     371
+val       1215     418     139    2069     100      79
+test      1215     419     139    2072     101      80
