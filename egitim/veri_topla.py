@@ -13,7 +13,7 @@ from pathlib import Path
 import cv2
 
 KOK = Path(__file__).resolve().parent.parent
-MODEL = KOK / "modeller" / "kkd_yolo26s_sh17.pt"
+MODEL = KOK / "modeller" / "kkd_yolo26s_yakin_eldiven.pt"
 
 IPUCLARI = [
     "Karsidan dur", "Sola don", "Saga don", "Arkani don", "One egil",

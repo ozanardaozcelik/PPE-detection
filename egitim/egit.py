@@ -1,7 +1,7 @@
 # YOLO eğitimi (ultralytics)
 # Örnek:
 #   python egitim/egit.py                                   # SH17 üzerinde yolo26s
-#   python egitim/egit.py --veri data/kendi.yaml --model modeller/kkd_yolo26s_sh17.pt --epoch 50 --ad finetune
+#   python egitim/egit.py --veri data/kendi.yaml --model modeller/kkd_yolo26s_yakin_eldiven.pt --epoch 20 --ad finetune
 # Fine-tune için --model'e önceden eğitilmiş .pt verilir.
 
 import argparse

@@ -22,7 +22,7 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 
 KOK = Path(__file__).resolve().parent.parent
 REFERANS_MODEL = KOK / "modeller" / "referans" / "ppe_detection.torchscript"
-KENDI_MODEL = KOK / "modeller" / "kkd_yolo26s_sh17.pt"
+KENDI_MODEL = KOK / "modeller" / "kkd_yolo26s_yakin_eldiven.pt"
 VARSAYILAN_MODEL = KENDI_MODEL if KENDI_MODEL.exists() else REFERANS_MODEL
 
 SINIFLAR = ["gloves", "helmet", "human", "mask", "vest"]
