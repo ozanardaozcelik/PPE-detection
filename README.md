@@ -11,7 +11,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python uygulama/webcam_demo.py
 ```
 
-Varsayılan model `modeller/kkd_yolo26s_yakin_eldiven.pt` (test mAP50: kask 0.94, kişi 0.94, maske 0.91, yelek 0.90, eldiven 0.51). Sonuçlar: [docs/sonuclar/yolo26s_yakin_eldiven/SONUC.md](docs/sonuclar/yolo26s_yakin_eldiven/SONUC.md)
+Arayüzün varsayılan modeli `modeller/kkd_yolo26s_yakin_eldiven_v4.pt` (temizlenmiş veri; test mAP50: kask 0.95, kişi 0.94, yelek 0.91, cerrahi maske 0.86, çıplak el 0.85, eldiven 0.56). Sonuçlar: [docs/sonuclar/yolo26s_yakin_eldiven_v4/SONUC.md](docs/sonuclar/yolo26s_yakin_eldiven_v4/SONUC.md). `webcam_demo.py` hâlâ v1 (`kkd_yolo26s_yakin_eldiven.pt`) ile açılır.
 
 ![Demo çıktısı](docs/referans/demo_cikti.jpg)
 

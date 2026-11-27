@@ -56,14 +56,14 @@ METIN, SOLUK = "#e7eef5", "#8597a8"
 YESIL, KIRMIZI, TURUNCU, MAVI, GRI, VURGU = "#22c55e", "#ef4444", "#f59e0b", "#3b82f6", "#64748b", "#22d3ee"
 FONT = "Chakra Petch"
 
-# Sınıf (model.names) -> Türkçe ad, kutu rengi, test setindeki F1-max güven eşiği
+# Sınıf (model.names) -> Türkçe ad, kutu rengi, varsayılan güven eşiği (v4 test F1-max; kişi/eldiven yanlış alarm için yukarı çekildi)
 SINIF_BILGI = {
-    "helmet": ("Kask", "#facc15", 0.34),
-    "vest": ("Yelek", "#fb923c", 0.42),
-    "gloves": ("Eldiven", "#c084fc", 0.30),
-    "mask": ("Maske", "#38bdf8", 0.54),
+    "helmet": ("Kask", "#facc15", 0.41),
+    "vest": ("Yelek", "#fb923c", 0.48),
+    "gloves": ("Eldiven", "#c084fc", 0.40),
+    "mask": ("Maske", "#38bdf8", 0.45),
     "no_gloves": ("Çıplak el", "#ef4444", 0.40),
-    "human": ("Kişi", "#94a3b8", 0.36),
+    "human": ("Kişi", "#94a3b8", 0.50),
 }
 TUM_SINIFLAR = ["helmet", "vest", "gloves", "mask", "no_gloves", "human"]
 EKIPMAN = ["helmet", "vest", "gloves", "mask"]           # zorunlu seçilebilen / panelde gösterilen
@@ -72,7 +72,7 @@ KISI_SINIFLARI = ["helmet", "vest", "gloves", "mask", "no_gloves"]  # kişiye at
 VARSAYILAN_AYAR = {
     "model": "", "kaynak": "0", "cihaz": "otomatik", "aynala": True, "zorunlu": ["helmet", "vest", "gloves", "mask"],
     "ses": True, "kapi_modu": False, "ihlal_kaydet": True, "ihlal_bekleme": 15,
-    "esikler": {s: SINIF_BILGI[s][2] for s in TUM_SINIFLAR}, "n_var": 3, "m_yok": 8,
+    "esikler": {s: SINIF_BILGI[s][2] for s in TUM_SINIFLAR}, "n_var": 3, "m_yok": 8, "min_kisi_alan": 0.02,
 }
 
 
@@ -415,6 +415,8 @@ class TespitIscisi(QObject):
         self.model_yolu, self.kaynak = ayar["model"], str(ayar["kaynak"])
         self.cihaz_tercih, self.aynala = ayar["cihaz"], ayar["aynala"]
         self.esikler = dict(ayar["esikler"])
+        self.min_kisi_alan = ayar.get("min_kisi_alan", 0.02)
+        self.son_ham = None
         self._dur = False
 
     def esikleri_ayarla(self, esikler):
@@ -439,12 +441,28 @@ class TespitIscisi(QObject):
     def _tespit(self, model, kare):
         taban = min(self.esikler.values()) if self.esikler else 0.25
         r = model.predict(kare, conf=taban, iou=0.45, imgsz=640, device=self.cihaz, verbose=False)[0]
+        h, w = kare.shape[:2]
+        self.son_ham = (r.names, r.boxes.cls.tolist(), r.boxes.xywhn.tolist())  # veri toplama için
         sonuc = []
         for c, s, b in zip(r.boxes.cls.tolist(), r.boxes.conf.tolist(), r.boxes.xyxy.round().int().cpu().numpy()):
             ad = r.names[int(c)]
-            if s >= self.esikler.get(ad, 0.4):
-                sonuc.append((ad, float(s), tuple(int(v) for v in b)))
-        return sonuc
+            if s < self.esikler.get(ad, 0.4):
+                continue
+            kutu = tuple(int(v) for v in b)
+            # Çok küçük "kişi" kutuları çoğunlukla yanlış tespit
+            if ad == "human" and (kutu[2] - kutu[0]) * (kutu[3] - kutu[1]) < self.min_kisi_alan * w * h:
+                continue
+            sonuc.append((ad, float(s), kutu))
+        # Aynı ele hem eldiven hem çıplak el düştüyse güveni yüksek olan kalır
+        eller = sorted((t for t in sonuc if t[0] in ("gloves", "no_gloves")), key=lambda t: -t[1])
+        atilan = set()
+        for i, a in enumerate(eller):
+            if id(a) in atilan:
+                continue
+            for b in eller[i + 1:]:
+                if b[0] != a[0] and iou(a[2], b[2]) > 0.4:
+                    atilan.add(id(b))
+        return [t for t in sonuc if id(t) not in atilan]
 
     def calistir(self):
         try:
@@ -671,8 +689,9 @@ class YoneticiPenceresi(QDialog):
         ek = QPushButton("Ekran görüntüsü kaydet"); ek.clicked.connect(ana.ekran_kaydet)
         tm = QPushButton("Olay listesini temizle"); tm.clicked.connect(ana.olaylar.clear)
         ts = QPushButton("Sesi dene"); ts.clicked.connect(ana.uyarici.cal)
+        vt = QPushButton("Bu kareyi veri toplama için kaydet  (K)"); vt.clicked.connect(ana.kare_topla)
         bilgi = QLabel(ana.bilgi_metni()); bilgi.setObjectName("altbaslik"); bilgi.setWordWrap(True)
-        for w in (ek, tm, ts):
+        for w in (ek, tm, ts, vt):
             tl.addWidget(w)
         tl.addSpacing(8); tl.addWidget(bilgi); tl.addStretch(1)
         sekmeler.addTab(t, "Araçlar")
@@ -1036,6 +1055,22 @@ class AnaPencere(QMainWindow):
             self.kapi_kart.setStyleSheet(f"QFrame#kart {{ background:{KART}; border:2px solid {renk}; border-radius:12px; }}")
             self.goruntu.cerceve = renk if self.iplik and yakin is not None else None
 
+    def kare_topla(self):
+        """Yanlış tespit görülen kareyi + modelin ham tahminlerini (YOLO formatı) yeniden etiketleme için kaydeder."""
+        if self.son_kare is None or self.isci is None or self.isci.son_ham is None:
+            self._olay("Kaydedilecek kare yok", GRI, bildirim=False)
+            return
+        kok = KAYIT / "veri_toplama"
+        (kok / "images").mkdir(parents=True, exist_ok=True); (kok / "labels").mkdir(exist_ok=True)
+        ad = time.strftime("%Y%m%d_%H%M%S") + f"_{int(time.time() * 1000) % 1000:03d}"
+        cv2.imwrite(str(kok / "images" / f"{ad}.jpg"), self.son_kare)
+        isimler, siniflar, kutular = self.isci.son_ham
+        (kok / "labels" / f"{ad}.txt").write_text("".join(
+            f"{int(c)} " + " ".join(f"{v:.6f}" for v in b) + "\n" for c, b in zip(siniflar, kutular)))
+        (kok / "classes.txt").write_text("\n".join(isimler[i] for i in sorted(isimler)) + "\n")
+        sayi = len(list((kok / "images").glob("*.jpg")))
+        self._olay(f"Kare kaydedildi (toplam {sayi}) → {goreli(kok)}", VURGU)
+
     def ekran_kaydet(self):
         KAYIT.mkdir(exist_ok=True)
         yol = KAYIT / f"ekran_{time.strftime('%Y%m%d_%H%M%S')}.png"
@@ -1047,6 +1082,8 @@ class AnaPencere(QMainWindow):
             self.showNormal() if self.isFullScreen() else self.showFullScreen()
         elif e.key() == Qt.Key_Escape and self.isFullScreen():
             self.showNormal()
+        elif e.key() == Qt.Key_K:
+            self.kare_topla()
         elif e.key() == Qt.Key_Space:
             self.baslat_durdur()
         else:
