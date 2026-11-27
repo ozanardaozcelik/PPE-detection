@@ -15,6 +15,23 @@ Varsayılan model `modeller/kkd_yolo26s_yakin_eldiven.pt` (test mAP50: kask 0.94
 
 ![Demo çıktısı](docs/referans/demo_cikti.jpg)
 
+## 🖥️ Arayüz (PyQt5)
+
+```bash
+.venv/bin/pip install -r requirements.txt      # PyQt5 dahil
+.venv/bin/python uygulama/kkd_arayuz.py         # webcam 0
+.venv/bin/python uygulama/kkd_arayuz.py --kaynak video.mp4 --kapi --otomatik
+.venv/bin/python uygulama/kkd_arayuz.py --yonetici-sifre 1234   # Superadmin paneli şifreli
+```
+
+- **Kullanıcı ekranı:** canlı görüntü, genel durum ("Tam korumalı" / "Kask eksik"), ekipman kartları, son olaylar. F11 tam ekran, Boşluk başlat/durdur.
+- **Kişi bazlı kontrol:** ekipman kişinin kutusuna konumuna göre atanır (kask başta, yelek gövdede, eldiven elde); her kişi için ayrı ihlal. Yakın çekimde kişi kutusu çıkmazsa ekipman/el görüldüğünde kadrajda bir kişi var sayılır.
+- **İhlal kaydı:** ihlal anının fotoğrafı `kayitlar/ihlaller/TARİH/`, kaydı `kayitlar/ihlaller.db` (SQLite). Superadmin → İhlaller sekmesinde liste ve CSV dışa aktarma.
+- **Giriş kapısı modu:** kameraya en yakın kişi için büyük "GEÇEBİLİRSİNİZ / GİRİŞ YOK" ekranı.
+- **Superadmin** (sağ üst): model, kaynak, cihaz (otomatik: GPU'da yer varsa GPU), aynalama, zorunlu ekipman, sınıf eşikleri, ardışık kare sayıları, ses. Ayarlar `kayitlar/ayarlar.json` dosyasında kalıcı.
+- **Ses:** ihlalde "bip bip bip"; `uygulama/sesler/ihlal.wav` konursa bip yerine o çalar.
+- Yazı tipi: Chakra Petch (`uygulama/fontlar/`, SIL Open Font License).
+
 ## 🚀 Başlarken
 
 ```bash

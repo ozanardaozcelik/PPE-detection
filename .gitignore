@@ -19,3 +19,6 @@ runs/
 *.db
 
 .DS_Store
+
+# Arayüz kayıtları (ayarlar, ihlaller, ekran görüntüleri)
+kayitlar/
