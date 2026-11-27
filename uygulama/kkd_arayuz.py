@@ -259,7 +259,7 @@ class KisiTakipci:
         self.sifirla()
 
     def sifirla(self):
-        self.izler, self.sayac = [], 0
+        self.izler = []
 
     @staticmethod
     def _ata(kutu, sinif, izler):
@@ -318,8 +318,10 @@ class KisiTakipci:
                 z.kutu = k if sanal != z.sanal else tuple(0.6 * a + 0.4 * b for a, b in zip(k, z.kutu))
                 z.yas += 1; z.kayip = 0; z.sanal = sanal
             else:
-                self.sayac += 1
-                z = Iz(self.sayac, k, self.n_var, self.m_yok); z.sanal = sanal
+                # Kadrajdaki kişilere boştaki en küçük numara verilir (çıkan kişinin numarası yeniden kullanılır)
+                dolu = {x.no for x in self.izler}
+                no = next(i for i in range(1, len(dolu) + 2) if i not in dolu)
+                z = Iz(no, k, self.n_var, self.m_yok); z.sanal = sanal
                 self.izler.append(z); eslesen[i] = z
         gorulen = set(id(z) for z in eslesen.values())
         for z in list(self.izler):
