@@ -18,13 +18,13 @@ Bu, projenin **çalışma reposu**: modelleri adım adım nasıl geliştirdiğim
 
 1. [Çalıştırma](#1-çalıştırma)
 2. [Repo yapısı](#2-repo-yapısı)
-3. [Model geliştirme süreci (v0 → v5)](#3-model-geliştirme-süreci-v0--v5)
+3. [Model geliştirme süreci (v1 → v5)](#3-model-geliştirme-süreci-v1--v5)
 4. [Veri setleri](#4-veri-setleri)
 5. [Değerlendirme yöntemi](#5-değerlendirme-yöntemi)
 6. [Arayüz](#6-arayüz)
 7. [Bilinen sınırlamalar ve sıradaki işler](#7-bilinen-sınırlamalar-ve-sıradaki-işler)
 8. [Çalışma düzeni](#8-çalışma-düzeni)
-9. [Referans](#9-referans)
+9. [Kaynaklar](#9-kaynaklar)
 
 ---
 
@@ -56,18 +56,16 @@ Ayarlar (model, kamera, zorunlu ekipman, eşikler) arayüzde sağ üstteki **Sup
 | `scripts/` | Kurulum, veri sızıntısı kontrolleri |
 | `data/*.yaml` | Eğitimde kullanılan veri tanımları (verinin kendisi repoda yok) |
 | `docs/sonuclar/` | **Her modelin sonuç raporu** (`SONUC.md`), karşılaştırma tabloları, eğitim grafikleri |
-| `docs/YOL_HARITASI.md` | Referans projenin analizi ve başlangıç planı |
 | `docs/VERI_TOPLAMA_PLANI.md` | Kendi ekipmanımızla veri toplama planı |
 | `mds/githubpush.md` | Branch ve push kuralları |
 
-## 3. Model geliştirme süreci (v0 → v5)
+## 3. Model geliştirme süreci (v1 → v5)
 
 Her adımda bir önceki modelden **ince ayar** (fine-tune) yaptık ve yeni modeli ancak **kabul ölçütünü** geçerse kullandık: zaten iyi olan sınıflar (kask, kişi, yelek) en fazla 0.01 düşebilir, hedeflenen sınıf iyileşmeli.
 
 | Sürüm | Model dosyası | Ne yaptık | Neden | Sonuç (test mAP50) | Rapor |
 |---|---|---|---|---|---|
-| v0 | referans projenin `ppe_detection.torchscript` modeli (repoda yok) | Referans projenin hazır YOLOv5 modeliyle demo | Başlangıç noktası; dataset ve eğitim kodu paylaşılmadığı için kendi modelimizi eğittik | — | `docs/YOL_HARITASI.md` |
-| v1-a | `kkd_yolo26s_sh17.pt` | SH17 veri setiyle sıfırdan YOLO26s eğitimi (34 epoch) | Kendi modelimiz; sınıf sırasını referansla aynı tuttuk | 0.549 | `docs/sonuclar/yolo26s_sh17/` |
+| v1-a | `kkd_yolo26s_sh17.pt` | SH17 veri setiyle sıfırdan YOLO26s eğitimi (34 epoch) | İlk kendi modelimiz | 0.549 | `docs/sonuclar/yolo26s_sh17/` |
 | v1-b | `kkd_yolo26s_yakin.pt` | Yakın plan ince ayarı: HJ + Face Mask + SH17'nin yakın kareleri | SH17 fabrika/uzak çekim; webcam yakın plan | 0.835 | `docs/sonuclar/yolo26s_yakin_ara/` |
 | v1 | `kkd_yolo26s_yakin_eldiven.pt` | Eldivenli görselleri 4× tekrar ederek ince ayar | Eldiven en zayıf sınıftı (0.49) | 0.841 (eldiven 0.51) | `docs/sonuclar/yolo26s_yakin_eldiven/` |
 | v2 | `kkd_yolo26s_yakin_eldiven_v2.pt` | Construction-PPE (CPPE) eklendi | Eldiven çeşitliliği | ≈ v1; dış testte maske düştü → **kullanılmadı** | `karsilastirma.json` |
@@ -127,15 +125,13 @@ Genel test setinde: kask 0.945 · kişi 0.936 · yelek 0.908 · cerrahi maske 0.
 - **Veri toplama kısayolu:** yanlış tespit görülen kare **K** tuşuyla modelin tahminleriyle birlikte kaydedilir (sonraki eğitim için).
 - İhlalde sesli uyarı (bip); `uygulama/sesler/ihlal.wav` konursa o çalar.
 
-![Demo çıktısı](docs/referans/demo_cikti.jpg)
-
 ## 7. Bilinen sınırlamalar ve sıradaki işler
 
 - Kendi verimiz **tek mekân** (lab) ve ağırlıkla **tek kişi** ile çekildi; kendi test setindeki yüksek sonuç başka kişi/ortamda bu kadar olmayabilir. Sıradaki adım: başka kişiler ve ikinci bir mekânla çekim (`docs/VERI_TOPLAMA_PLANI.md`, 2. aşama).
 - Genel test setinde eldiven hâlâ en zayıf sınıf (0.57); kaçırılanların çoğu küçük/uzak eldiven.
 - Maske yalnızca cerrahi maskeyi kapsıyor; FFP2/gaz maskesi gibi iş tipi solunum koruyucuları tanınmıyor.
 - SH17'nin "el" etiketinde eldivenli eller de "çıplak el" olarak geçiyor; tam temizlik yapılmadı.
-- Referans projedeki kimlik kartı okuma (OCR) ve e-posta uyarısı henüz yok.
+- Kimlik kartı okuma (OCR) ve e-posta uyarısı henüz yok.
 
 ## 8. Çalışma düzeni
 
@@ -143,9 +139,7 @@ Genel test setinde: kask 0.945 · kişi 0.936 · yelek 0.908 · cerrahi maske 0.
 - Commit geçmişi projenin gelişimini adım adım gösterir (iskelet → SH17 modeli → yakın plan → eldiven → v3 → veri temizliği + arayüz → v4 → v5).
 - Büyük dosyalar (`data/raw`, `data/processed`, `data/kendi_v5`, `runs/`) `.gitignore`'da; yalnızca eğitilmiş modeller ve sonuç raporları repoda.
 
-## 9. Referans
+## 9. Kaynaklar
 
-Proje, aşağıdaki çalışmanın amacı ve mimarisi örnek alınarak geliştirildi; kod yeniden yazıldı, `modeller/` altındaki modeller tamamen kendi eğittiklerimizdir. Başlangıçta denediğimiz referans modelleri (`ppe_detection`, `id_card_detection`) lisans dosyası olmadığı için bu repoda paylaşılmıyor; kendi kaynağından indirilip `modeller/referans/` altına konabilir:
-
-- Atik, E., Semerci, S., Çetinbaş, Ö. — *Kişisel Koruyucu Donanım Tespit Sistemi*, Marmara Üniversitesi Bitirme Projesi, 2025. https://github.com/smhsmrc/170422824_Semih_Semerci_PPE-Detection
 - Ultralytics YOLO: https://github.com/ultralytics/ultralytics
+- Veri setleri: [4. bölüm](#4-veri-setleri)
