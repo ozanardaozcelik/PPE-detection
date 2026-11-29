@@ -11,7 +11,6 @@ runs/
 *.pt
 *.onnx
 *.torchscript
-!modeller/referans/*.torchscript
 !modeller/kkd_*.pt
 
 # Gizli bilgiler
@@ -27,3 +26,6 @@ kayitlar/
 data/kendi_v5/
 data/kendi_v5_paket_*.zip
 data/kkd_v5_paket_*.zip
+
+# Referans projenin modelleri (lisanssız, repoda paylaşılmıyor)
+modeller/referans/

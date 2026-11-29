@@ -51,7 +51,7 @@ Ayarlar (model, kamera, zorunlu ekipman, eşikler) arayüzde sağ üstteki **Sup
 | `uygulama/kkd_arayuz.py` | Ana uygulama: PyQt5 arayüzü, kişi bazlı kontrol, ihlal kaydı |
 | `uygulama/veri_toplama.py` | Kendi verimiz için çekim + model ile ön etiket + elle etiket düzeltme aracı |
 | `uygulama/webcam_demo.py` | İlk demo (OpenCV penceresi) |
-| `modeller/` | Eğittiğimiz modeller (`kkd_yolo26s_*.pt`) ve referans projenin modelleri (`referans/`) |
+| `modeller/` | Eğittiğimiz modeller (`kkd_yolo26s_*.pt`) |
 | `egitim/` | Veri hazırlama, eğitim ve değerlendirme scriptleri |
 | `scripts/` | Kurulum, veri sızıntısı kontrolleri |
 | `data/*.yaml` | Eğitimde kullanılan veri tanımları (verinin kendisi repoda yok) |
@@ -66,7 +66,7 @@ Her adımda bir önceki modelden **ince ayar** (fine-tune) yaptık ve yeni model
 
 | Sürüm | Model dosyası | Ne yaptık | Neden | Sonuç (test mAP50) | Rapor |
 |---|---|---|---|---|---|
-| v0 | `referans/ppe_detection.torchscript` | Referans projenin hazır YOLOv5 modeliyle demo | Başlangıç noktası; dataset ve eğitim kodu paylaşılmadığı için kendi modelimizi eğittik | — | `docs/YOL_HARITASI.md` |
+| v0 | referans projenin `ppe_detection.torchscript` modeli (repoda yok) | Referans projenin hazır YOLOv5 modeliyle demo | Başlangıç noktası; dataset ve eğitim kodu paylaşılmadığı için kendi modelimizi eğittik | — | `docs/YOL_HARITASI.md` |
 | v1-a | `kkd_yolo26s_sh17.pt` | SH17 veri setiyle sıfırdan YOLO26s eğitimi (34 epoch) | Kendi modelimiz; sınıf sırasını referansla aynı tuttuk | 0.549 | `docs/sonuclar/yolo26s_sh17/` |
 | v1-b | `kkd_yolo26s_yakin.pt` | Yakın plan ince ayarı: HJ + Face Mask + SH17'nin yakın kareleri | SH17 fabrika/uzak çekim; webcam yakın plan | 0.835 | `docs/sonuclar/yolo26s_yakin_ara/` |
 | v1 | `kkd_yolo26s_yakin_eldiven.pt` | Eldivenli görselleri 4× tekrar ederek ince ayar | Eldiven en zayıf sınıftı (0.49) | 0.841 (eldiven 0.51) | `docs/sonuclar/yolo26s_yakin_eldiven/` |
@@ -145,7 +145,7 @@ Genel test setinde: kask 0.945 · kişi 0.936 · yelek 0.908 · cerrahi maske 0.
 
 ## 9. Referans
 
-Proje, aşağıdaki çalışmanın amacı ve mimarisi örnek alınarak geliştirildi; kod yeniden yazıldı, modeller ve veri setleri bize aittir. `modeller/referans/` altındaki modeller bu çalışmaya aittir:
+Proje, aşağıdaki çalışmanın amacı ve mimarisi örnek alınarak geliştirildi; kod yeniden yazıldı, `modeller/` altındaki modeller tamamen kendi eğittiklerimizdir. Başlangıçta denediğimiz referans modelleri (`ppe_detection`, `id_card_detection`) lisans dosyası olmadığı için bu repoda paylaşılmıyor; kendi kaynağından indirilip `modeller/referans/` altına konabilir:
 
 - Atik, E., Semerci, S., Çetinbaş, Ö. — *Kişisel Koruyucu Donanım Tespit Sistemi*, Marmara Üniversitesi Bitirme Projesi, 2025. https://github.com/smhsmrc/170422824_Semih_Semerci_PPE-Detection
 - Ultralytics YOLO: https://github.com/ultralytics/ultralytics

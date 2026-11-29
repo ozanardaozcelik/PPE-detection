@@ -4,6 +4,8 @@ Kaynak: https://github.com/smhsmrc/170422824_Semih_Semerci_PPE-Detection
 
 ## 1. Repoya alınanlar
 
+> Not: `modeller/referans/` altındaki referans modeller lisans dosyası olmadığı için repoda paylaşılmıyor; referans repodan indirilip oraya konabilir.
+
 | Dosya | Açıklama |
 |---|---|
 | `modeller/referans/ppe_detection.torchscript` | YOLOv5, 640x640, 5 sınıf: `gloves, helmet, human, mask, vest` (bu sırayla) |
