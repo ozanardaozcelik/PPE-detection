@@ -27,5 +27,9 @@ data/kendi_v5/
 data/kendi_v5_paket_*.zip
 data/kkd_v5_paket_*.zip
 
-# Referans projenin modelleri (lisanssız, repoda paylaşılmıyor)
+# Referans projenin modelleri, raporu ve rapor görselleri (lisanssız, repoda paylaşılmıyor)
 modeller/referans/
+docs/referans/Bitirme_Projesi_Final_Raporu.docx
+docs/referans/karisiklik_matrisi.jpg
+docs/referans/ornek_arayuz_sari_yelek.jpg
+docs/referans/ornek_tam_kkd.png
