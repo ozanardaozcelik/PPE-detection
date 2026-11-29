@@ -1,5 +1,5 @@
 # SH17 (17 sınıf) -> bizim 5 sınıflık KKD dataseti (YOLO formatı), sızıntısız train/val/test
-# Sınıf sırası referans modelle aynı: gloves, helmet, human, mask, vest
+# Sınıf sırası: gloves, helmet, human, mask, vest
 # Bölme: aynı çekim oturumu (yakın Pexels ID) + görsel olarak çok benzer kareler aynı gruba
 #        girer, gruplar bölünmeden %70/%15/%15 dağıtılır
 # Girdi : data/raw/sh17/{pexels, labels}

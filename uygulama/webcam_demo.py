@@ -1,9 +1,9 @@
 # KKD tespiti — basit webcam / görüntü / video demosu
-# Model: kendi YOLO26 modelimiz (.pt) ya da referans projenin YOLOv5 TorchScript modeli
+# Model: kendi YOLO26 modelimiz (.pt); YOLOv5 TorchScript (.torchscript) modelleri de yüklenebilir
 # Kullanım:
 #   python uygulama/webcam_demo.py                                  # varsayılan webcam (0)
 #   python uygulama/webcam_demo.py --kaynak 1                       # ikinci kamera
-#   python uygulama/webcam_demo.py --model modeller/referans/ppe_detection.torchscript
+#   python uygulama/webcam_demo.py --model modeller/kkd_yolo26s_yakin_eldiven_v3.pt
 #   python uygulama/webcam_demo.py --zorunlu kask,yelek,maske,eldiven
 #   python uygulama/webcam_demo.py --kaynak foto.jpg --cikti sonuc.jpg
 # Tuşlar: q = çıkış, s = ekran görüntüsü kaydet
@@ -21,9 +21,8 @@ import torchvision
 warnings.filterwarnings("ignore", category=FutureWarning)
 
 KOK = Path(__file__).resolve().parent.parent
-REFERANS_MODEL = KOK / "modeller" / "referans" / "ppe_detection.torchscript"
 KENDI_MODEL = KOK / "modeller" / "kkd_yolo26s_yakin_eldiven.pt"
-VARSAYILAN_MODEL = KENDI_MODEL if KENDI_MODEL.exists() else REFERANS_MODEL
+VARSAYILAN_MODEL = KENDI_MODEL
 
 SINIFLAR = ["gloves", "helmet", "human", "mask", "vest"]
 TR_AD = {"gloves": "Eldiven", "helmet": "Kask", "human": "Kisi", "mask": "Maske", "vest": "Yelek"}
