@@ -1,0 +1,11 @@
+path: /home/dloozi/Desktop/Dersler/GoruntuIsleme/kkd-tespit/data/processed/kkd_eldiven_v2
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: gloves
+  1: helmet
+  2: human
+  3: mask
+  4: vest

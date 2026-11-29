@@ -1,0 +1,13 @@
+# Eralp'in topladığı v5 verisi (v4 ön etiket + elle düzeltildi). Bölme video bazlı.
+path: /home/dloozi/Desktop/Dersler/GoruntuIsleme/kkd-tespit/data/kendi_v5
+train: train.txt
+val: val.txt
+test: test.txt
+
+names:
+  0: gloves
+  1: helmet
+  2: human
+  3: mask
+  4: vest
+  5: no_gloves

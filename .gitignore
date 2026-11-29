@@ -11,9 +11,19 @@ runs/
 *.pt
 *.onnx
 *.torchscript
+!modeller/referans/*.torchscript
+!modeller/kkd_*.pt
 
 # Gizli bilgiler
 .env
 *.db
 
 .DS_Store
+
+# Arayüz kayıtları (ayarlar, ihlaller, ekran görüntüleri)
+kayitlar/
+
+# Kendi topladığımız v5 verisi (büyük)
+data/kendi_v5/
+data/kendi_v5_paket_*.zip
+data/kkd_v5_paket_*.zip

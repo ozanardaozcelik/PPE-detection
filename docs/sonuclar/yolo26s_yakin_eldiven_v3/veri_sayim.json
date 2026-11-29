@@ -1,0 +1,44 @@
+{
+  "train": {
+    "görsel": 9252,
+    "no_gloves_kutusu": 10660,
+    "eldivenle_çakışan_atılan_el": 60
+  },
+  "val": {
+    "görsel": 1606,
+    "no_gloves_kutusu": 1723,
+    "eldivenle_çakışan_atılan_el": 3
+  },
+  "dis_val": {
+    "görsel": 150,
+    "no_gloves_kutusu": 150,
+    "eldivenle_çakışan_atılan_el": 0
+  },
+  "test": {
+    "görsel": 1631,
+    "no_gloves_kutusu": 1763,
+    "eldivenle_çakışan_atılan_el": 11
+  },
+  "dis_test": {
+    "görsel": 150,
+    "no_gloves_kutusu": 150,
+    "eldivenle_çakışan_atılan_el": 0
+  },
+  "train_sinif_kutu": {
+    "gloves": 3314,
+    "helmet": 7554,
+    "human": 15687,
+    "mask": 2715,
+    "vest": 6272,
+    "no_gloves": 10660
+  },
+  "train_sinif_oran": {
+    "gloves": 0.072,
+    "helmet": 0.163,
+    "human": 0.34,
+    "mask": 0.059,
+    "vest": 0.136,
+    "no_gloves": 0.231
+  },
+  "train_eldivenli_oran": 0.164
+}

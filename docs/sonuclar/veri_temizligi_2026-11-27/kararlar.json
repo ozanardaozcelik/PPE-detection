@@ -1,0 +1,9768 @@
+[
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-035.txt",
+"sil": [
+"3 0.298915 0.267972 0.090206 0.101906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-036.txt",
+"sil": [
+"3 0.470613 0.270650 0.079859 0.044684"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-038.txt",
+"sil": [
+"3 0.716757 0.264965 0.079852 0.079298"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-182.txt",
+"sil": [
+"3 0.655835 0.183108 0.122315 0.053669"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-504.txt",
+"sil": [
+"3 0.427186 0.188831 0.153293 0.080021"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-570.txt",
+"sil": [
+"3 0.438462 0.259157 0.131672 0.067859"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-657.txt",
+"sil": [
+"3 0.412221 0.286490 0.157081 0.064490"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_val_ultralytics-ppe-nov2026-024.txt",
+"sil": [
+"3 0.357724 0.073430 0.044624 0.029240"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "cppe_val_ultralytics-ppe-nov2026-048.txt",
+"sil": [
+"3 0.328741 0.205327 0.072844 0.115522"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07476.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.849048 0.348693 0.156110 0.142072",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07518.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.084985 0.597585 0.098032 0.136115",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07594.txt",
+"sil": [
+"0 0.026628 0.439919 0.050356 0.097502"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07945.txt",
+"sil": [
+"0 0.283559 0.700795 0.064650 0.065062"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07953.txt",
+"sil": [
+"0 0.715658 0.700966 0.063745 0.064178"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07980.txt",
+"sil": [
+"0 0.631886 0.593469 0.032964 0.030245"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08092.txt",
+"sil": [
+"0 0.366424 0.592547 0.032697 0.030131"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08210.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.384721 0.630727 0.099944 0.120184",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08412.txt",
+"sil": [
+"0 0.666503 0.598209 0.020055 0.028003"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08703.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.360265 0.563284 0.133158 0.145509",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08742.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.394473 0.373687 0.060396 0.101914",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08752.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.943328 0.672018 0.077204 0.113552",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08886.txt",
+"sil": [
+"0 0.872612 0.539993 0.147586 0.096807"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08888.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.730987 0.773522 0.069281 0.094434",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00048.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.326353 0.686723 0.099829 0.072694",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00096.txt",
+"sil": [
+"0 0.694353 0.954275 0.306999 0.091412"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00204.txt",
+"sil": [
+"0 0.580675 0.771400 0.114146 0.180794"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00221.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.078816 0.319575 0.112969 0.153223",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00257.txt",
+"sil": [
+"0 0.218192 0.674755 0.045421 0.042327"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00277.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.617233 0.879430 0.131237 0.156131",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00504.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.301648 0.431441 0.076824 0.076920",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00625.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.647586 0.577613 0.091588 0.083473",
+"5"
+],
+[
+"0 0.686464 0.711869 0.093585 0.111343",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00672.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.459214 0.685304 0.048327 0.070615",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00771.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.606887 0.834497 0.089650 0.093189",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00835.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.500345 0.929069 0.114272 0.128692",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00847.txt",
+"sil": [
+"0 0.389906 0.578120 0.023054 0.034267"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00848.txt",
+"sil": [
+"0 0.699194 0.496538 0.077165 0.049321"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00870.txt",
+"sil": [
+"0 0.845352 0.563451 0.039903 0.040024",
+"3 0.608680 0.410376 0.044023 0.034200"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00889.txt",
+"sil": [
+"0 0.102967 0.409157 0.059073 0.084379"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01088.txt",
+"sil": [
+"3 0.311964 0.011448 0.053701 0.022896"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01097.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.686226 0.743915 0.112278 0.158514",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01332.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.591705 0.575414 0.081562 0.078369",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01458.txt",
+"sil": [
+"0 0.796738 0.802112 0.077129 0.105728"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01680.txt",
+"sil": [
+"0 0.399594 0.537635 0.041636 0.051517"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01743.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.494299 0.786471 0.120570 0.159335",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01876.txt",
+"sil": [
+"3 0.200914 0.410567 0.095382 0.094800"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01976.txt",
+"sil": [
+"0 0.528220 0.374905 0.028900 0.037889",
+"0 0.492897 0.365167 0.026288 0.034825"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02067.txt",
+"sil": [
+"3 0.303805 0.365838 0.170641 0.184000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02141.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.834814 0.494107 0.102930 0.164961",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02157.txt",
+"sil": [
+"0 0.058368 0.535895 0.021801 0.027353"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02160.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.284404 0.376811 0.104000 0.105178",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02177.txt",
+"sil": [
+"0 0.144793 0.615702 0.047513 0.047785"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02180.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.622681 0.905185 0.071289 0.071871",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02188.txt",
+"sil": [
+"0 0.870651 0.370955 0.111316 0.209353"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02204.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.320379 0.767354 0.135541 0.152824",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02257.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.711634 0.397488 0.208553 0.106879",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02267.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.766954 0.741383 0.079517 0.108429",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02359.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.602756 0.700689 0.086292 0.092594",
+"5"
+],
+[
+"0 0.604241 0.958313 0.079588 0.080625",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02536.txt",
+"sil": [
+"3 0.856155 0.276137 0.029338 0.038116",
+"0 0.883237 0.395577 0.022895 0.041061"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02664.txt",
+"sil": [
+"0 0.601948 0.596495 0.027610 0.063385",
+"0 0.717573 0.382790 0.025212 0.044885"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02718.txt",
+"sil": [
+"0 0.726399 0.366455 0.049842 0.039291"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02726.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.694146 0.879543 0.180152 0.195584",
+"5"
+],
+[
+"0 0.336193 0.890984 0.146938 0.130088",
+"5"
+],
+[
+"0 0.479386 0.811700 0.116471 0.157541",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02917.txt",
+"sil": [
+"3 0.249239 0.413018 0.065863 0.082960"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02949.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.961671 0.212754 0.076657 0.108843",
+"5"
+],
+[
+"0 0.691958 0.208877 0.100231 0.099601",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02966.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.086959 0.599080 0.101978 0.139402",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03156.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.708644 0.748977 0.148617 0.110877",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03288.txt",
+"sil": [
+"3 0.578158 0.354470 0.183051 0.173679"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03309.txt",
+"sil": [
+"3 0.848805 0.051443 0.302391 0.102886"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03490.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.337267 0.904201 0.213087 0.186445",
+"5"
+],
+[
+"0 0.492567 0.945228 0.135355 0.109543",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03491.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.199231 0.511652 0.165884 0.233156",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03539.txt",
+"sil": [
+"3 0.391753 0.429848 0.041964 0.075709"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03558.txt",
+"sil": [
+"0 0.429452 0.429208 0.325620 0.153342"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03660.txt",
+"sil": [
+"3 0.545751 0.460137 0.077682 0.076073"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03696.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.570407 0.843428 0.039169 0.070245",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03699.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.354181 0.795157 0.049802 0.086101",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03738.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.525142 0.658358 0.145422 0.115689",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03797.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.607595 0.371196 0.055739 0.099769",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03850.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.482940 0.908165 0.142254 0.168587",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03961.txt",
+"sil": [
+"0 0.306482 0.569990 0.035055 0.071280"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04018.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.654137 0.912613 0.134762 0.166277",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04020.txt",
+"sil": [
+"0 0.451727 0.873088 0.072624 0.080466"
+],
+"sinif_degistir": [
+[
+"0 0.675047 0.930573 0.121880 0.100937",
+"5"
+],
+[
+"0 0.454511 0.722037 0.123371 0.104878",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04065.txt",
+"sil": [
+"0 0.092614 0.405289 0.018229 0.021177"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04174.txt",
+"sil": [
+"0 0.443194 0.565707 0.060624 0.064663"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04206.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.680025 0.252105 0.082872 0.090894",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04243.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.849048 0.348693 0.156110 0.142072",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04363.txt",
+"sil": [
+"0 0.454462 0.613572 0.018529 0.037495",
+"3 0.285953 0.442727 0.024699 0.030169"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04376.txt",
+"sil": [
+"0 0.332220 0.564421 0.032930 0.033862"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04377.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.551432 0.789009 0.100248 0.123979",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04419.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.622681 0.905185 0.071289 0.071871",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04499.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.235596 0.428297 0.072713 0.074991",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04535.txt",
+"sil": [
+"0 0.348068 0.539265 0.057569 0.043025"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04605.txt",
+"sil": [
+"0 0.583959 0.537718 0.031038 0.047269"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04681.txt",
+"sil": [
+"0 0.755861 0.477607 0.019305 0.043010"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04726.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.485898 0.744829 0.163278 0.132524",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04802.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.340026 0.456564 0.063888 0.094363",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04933.txt",
+"sil": [
+"0 0.605313 0.860779 0.033679 0.068639"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05044.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.333977 0.309421 0.107265 0.101672",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05128.txt",
+"sil": [
+"0 0.939290 0.683287 0.018140 0.024732"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05185.txt",
+"sil": [
+"0 0.672623 0.801289 0.146589 0.205885",
+"3 0.313861 0.429209 0.072893 0.080004"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05333.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.516831 0.901625 0.137613 0.151159",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05397.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.390576 0.189608 0.088876 0.110685",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05419.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.459777 0.519280 0.064759 0.181072",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05463.txt",
+"sil": [
+"0 0.467231 0.603298 0.079440 0.087696"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05771.txt",
+"sil": [
+"0 0.281153 0.434586 0.036181 0.066394"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05928.txt",
+"sil": [
+"0 0.104507 0.187645 0.122399 0.107055"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06013.txt",
+"sil": [
+"0 0.117383 0.213470 0.034523 0.026214"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06095.txt",
+"sil": [
+"0 0.913608 0.945313 0.172785 0.109373"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06186.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.552606 0.906765 0.130614 0.124100",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06273.txt",
+"sil": [
+"3 0.500992 0.455053 0.195448 0.230759"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06310.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.275041 0.773978 0.052057 0.088066",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06518.txt",
+"sil": [
+"0 0.662867 0.738785 0.143666 0.154223"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06740.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.591714 0.716936 0.068369 0.082990",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06762.txt",
+"sil": [
+"0 0.835598 0.879430 0.261883 0.240908"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06818.txt",
+"sil": [
+"3 0.506435 0.517231 0.089302 0.044760"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06826.txt",
+"sil": [
+"0 0.540103 0.772475 0.080773 0.099505"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06998.txt",
+"sil": [
+"3 0.697169 0.159340 0.186550 0.318681"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07002.txt",
+"sil": [
+"0 0.391428 0.457258 0.041992 0.054719"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07021.txt",
+"sil": [
+"0 0.074339 0.661232 0.148657 0.187554"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07022.txt",
+"sil": [
+"0 0.893304 0.251099 0.025637 0.035839"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07027.txt",
+"sil": [
+"0 0.384939 0.601303 0.047430 0.037956",
+"0 0.678522 0.669426 0.054830 0.047978"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07058.txt",
+"sil": [
+"0 0.395300 0.533079 0.080314 0.100465"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07135.txt",
+"sil": [
+"0 0.581036 0.532337 0.040323 0.047475"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07208.txt",
+"sil": [
+"0 0.757679 0.614683 0.053196 0.055688"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07220.txt",
+"sil": [
+"0 0.731011 0.489599 0.024369 0.040198",
+"0 0.614409 0.530899 0.034280 0.043447"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07343.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.599466 0.580340 0.052489 0.080639",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_08985.txt",
+"sil": [
+"0 0.516663 0.796354 0.158100 0.101855"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09004.txt",
+"sil": [
+"0 0.528991 0.610736 0.023794 0.044199"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09028.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.462851 0.703225 0.148534 0.126977",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09033.txt",
+"sil": [
+"0 0.045949 0.579077 0.091254 0.206996"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09064.txt",
+"sil": [
+"0 0.640315 0.796201 0.063163 0.059437"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09136.txt",
+"sil": [
+"3 0.713559 0.443188 0.023822 0.027773"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09211.txt",
+"sil": [
+"3 0.492576 0.513069 0.087376 0.059671"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09231.txt",
+"sil": [
+"0 0.494832 0.540756 0.163595 0.167530"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09284.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.598997 0.610853 0.100329 0.124561",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09443.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.567809 0.568039 0.072991 0.066541",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09522.txt",
+"sil": [
+"3 0.230984 0.422035 0.067551 0.108509"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09557.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.735608 0.619466 0.111173 0.126842",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09582.txt",
+"sil": [
+"0 0.692768 0.690727 0.095872 0.106360",
+"0 0.613594 0.833027 0.150792 0.154516"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09595.txt",
+"sil": [
+"0 0.547095 0.560131 0.053420 0.062129"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09837.txt",
+"sil": [
+"0 0.500951 0.451017 0.059306 0.054879",
+"0 0.656631 0.494238 0.048497 0.049359"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09867.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.294564 0.744695 0.144638 0.112604",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09884.txt",
+"sil": [
+"0 0.550654 0.796794 0.032392 0.048855"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10093.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.552606 0.906765 0.130614 0.124100",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10132.txt",
+"sil": [
+"0 0.917989 0.625473 0.057325 0.087649"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10211.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.864267 0.850921 0.077908 0.092667",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10325.txt",
+"sil": [
+"0 0.784180 0.675366 0.047272 0.046168"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10387.txt",
+"sil": [
+"0 0.582045 0.767379 0.018320 0.020901"
+],
+"sinif_degistir": [
+[
+"0 0.680682 0.735688 0.021056 0.049395",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10411.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.487740 0.681090 0.145417 0.090185",
+"5"
+],
+[
+"0 0.435240 0.768540 0.080498 0.080359",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10483.txt",
+"sil": [
+"3 0.778861 0.312293 0.045675 0.059133"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10484.txt",
+"sil": [
+"3 0.320106 0.154028 0.157786 0.117816"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss0.txt",
+"sil": [
+"3 0.401367 0.333333 0.080078 0.120219"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss103.txt",
+"sil": [
+"3 0.170000 0.273333 0.130000 0.186667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss108.txt",
+"sil": [
+"3 0.418750 0.177778 0.062500 0.097778",
+"3 0.542500 0.206667 0.055000 0.102222",
+"3 0.922500 0.333333 0.035000 0.062222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss109.txt",
+"sil": [
+"3 0.735000 0.428750 0.390000 0.397500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss11.txt",
+"sil": [
+"3 0.917500 0.134831 0.025000 0.029963"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss111.txt",
+"sil": [
+"3 0.301250 0.263060 0.057500 0.085821",
+"3 0.376250 0.277985 0.052500 0.078358",
+"3 0.488750 0.300373 0.057500 0.093284",
+"3 0.756250 0.289179 0.057500 0.093284"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss115.txt",
+"sil": [
+"3 0.088750 0.295880 0.057500 0.089888",
+"3 0.227500 0.380150 0.060000 0.078652",
+"3 0.370000 0.370787 0.055000 0.082397",
+"3 0.443750 0.361423 0.027500 0.078652",
+"3 0.492500 0.353933 0.060000 0.071161"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss117.txt",
+"sil": [
+"3 0.594684 0.712500 0.318937 0.305000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss12.txt",
+"sil": [
+"3 0.435000 0.316176 0.055000 0.073529",
+"3 0.245000 0.235294 0.020000 0.036765",
+"3 0.405000 0.261029 0.045000 0.073529",
+"3 0.898750 0.224265 0.027500 0.051471"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss120.txt",
+"sil": [
+"3 0.401993 0.651250 0.411960 0.377500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss122.txt",
+"sil": [
+"3 0.682500 0.470037 0.360000 0.655431"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss123.txt",
+"sil": [
+"3 0.353750 0.548173 0.247500 0.392027",
+"3 0.685000 0.594684 0.235000 0.332226"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss127.txt",
+"sil": [
+"3 0.426966 0.157500 0.119850 0.085000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss129.txt",
+"sil": [
+"3 0.646250 0.184746 0.062500 0.098305"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss13.txt",
+"sil": [
+"3 0.090000 0.276549 0.040000 0.075221"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss134.txt",
+"sil": [
+"3 0.261250 0.153333 0.062500 0.137778",
+"3 0.470000 0.157778 0.045000 0.102222",
+"3 0.485000 0.386667 0.055000 0.115556",
+"3 0.692500 0.353333 0.040000 0.084444",
+"3 0.775000 0.226667 0.040000 0.071111"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss135.txt",
+"sil": [
+"3 0.241250 0.848889 0.237500 0.302222",
+"3 0.526250 0.588889 0.297500 0.582222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss136.txt",
+"sil": [
+"3 0.471910 0.328750 0.194757 0.132500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss138.txt",
+"sil": [
+"3 0.223750 0.717228 0.192500 0.355805",
+"3 0.455000 0.752809 0.175000 0.239700",
+"3 0.666250 0.520599 0.212500 0.352060"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss139.txt",
+"sil": [
+"3 0.085000 0.211111 0.055000 0.102222",
+"3 0.048750 0.857778 0.077500 0.142222",
+"3 0.276250 0.386667 0.057500 0.115556",
+"3 0.126250 0.744444 0.072500 0.137778",
+"3 0.378750 0.915556 0.067500 0.133333",
+"3 0.501250 0.300000 0.062500 0.111111",
+"3 0.570000 0.793333 0.075000 0.128889",
+"3 0.662500 0.106667 0.060000 0.097778",
+"3 0.642500 0.380000 0.055000 0.111111",
+"3 0.750000 0.106667 0.070000 0.124444",
+"3 0.896250 0.202222 0.067500 0.102222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss141.txt",
+"sil": [
+"0 0.359103 0.881951 0.116043 0.139348"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss144.txt",
+"sil": [
+"3 0.356250 0.152074 0.062500 0.129032",
+"3 0.555000 0.311060 0.050000 0.105991"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss146.txt",
+"sil": [
+"3 0.378750 0.588015 0.162500 0.262172",
+"3 0.736250 0.455056 0.147500 0.235955"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss147.txt",
+"sil": [
+"3 0.520000 0.102000 0.050000 0.084000",
+"3 0.707500 0.176000 0.055000 0.088000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss148.txt",
+"sil": [
+"3 0.497500 0.403846 0.240000 0.318681",
+"3 0.657500 0.410714 0.100000 0.162088"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss149.txt",
+"sil": [
+"3 0.136250 0.402827 0.082500 0.113074",
+"3 0.820000 0.257951 0.065000 0.113074",
+"3 0.861250 0.418728 0.072500 0.102473",
+"3 0.840000 0.689046 0.060000 0.106007"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss15.txt",
+"sil": [
+"3 0.476684 0.446250 0.341969 0.172500",
+"3 0.518135 0.870000 0.186528 0.090000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss150.txt",
+"sil": [
+"3 0.372093 0.495000 0.345515 0.310000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss151.txt",
+"sil": [
+"3 0.283750 0.675000 0.012500 0.030000",
+"4 0.680297 0.671289 0.067775 0.236004",
+"1 0.620548 0.684197 0.023942 0.042418"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss152.txt",
+"sil": [
+"3 0.185000 0.128975 0.040000 0.081272",
+"3 0.398750 0.203180 0.037500 0.053004"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss155.txt",
+"sil": [
+"3 0.300000 0.428889 0.215000 0.386667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss156.txt",
+"sil": [
+"3 0.092500 0.209738 0.050000 0.067416"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss157.txt",
+"sil": [
+"3 0.396250 0.437778 0.072500 0.182222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss159.txt",
+"sil": [
+"3 0.135000 0.411111 0.015000 0.031111",
+"3 0.443750 0.368889 0.012500 0.026667",
+"3 0.217500 0.402222 0.010000 0.040000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss16.txt",
+"sil": [
+"3 0.322259 0.715000 0.325581 0.295000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss164.txt",
+"sil": [
+"3 0.065000 0.300000 0.070000 0.130000",
+"3 0.658750 0.270000 0.037500 0.090000",
+"3 0.753750 0.337500 0.047500 0.095000",
+"3 0.841250 0.367500 0.047500 0.095000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss165.txt",
+"sil": [
+"3 0.143333 0.356371 0.220000 0.233261",
+"3 0.815556 0.402808 0.191111 0.222462"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss166.txt",
+"sil": [
+"3 0.310000 0.110487 0.130000 0.213483"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss168.txt",
+"sil": [
+"3 0.227500 0.375556 0.030000 0.048889",
+"3 0.570000 0.564444 0.295000 0.542222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss17.txt",
+"sil": [
+"3 0.401993 0.595000 0.318937 0.295000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss170.txt",
+"sil": [
+"3 0.426250 0.586667 0.342500 0.693333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss171.txt",
+"sil": [
+"3 0.710000 0.516250 0.385000 0.422500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss175.txt",
+"sil": [
+"3 0.358750 0.404867 0.152500 0.269912",
+"3 0.528750 0.358407 0.082500 0.274336"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss178.txt",
+"sil": [
+"3 0.404851 0.146250 0.130597 0.087500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss179.txt",
+"sil": [
+"3 0.461250 0.155431 0.072500 0.116105"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss180.txt",
+"sil": [
+"3 0.370432 0.622500 0.355482 0.335000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss182.txt",
+"sil": [
+"3 0.596250 0.295880 0.162500 0.224719"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss183.txt",
+"sil": [
+"3 0.433750 0.360000 0.077500 0.160000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss185.txt",
+"sil": [
+"3 0.262500 0.610487 0.080000 0.179775",
+"3 0.317500 0.498127 0.060000 0.157303"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss19.txt",
+"sil": [
+"3 0.255000 0.211864 0.065000 0.101695",
+"3 0.357500 0.591102 0.195000 0.300847",
+"3 0.855000 0.451271 0.165000 0.250000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss190.txt",
+"sil": [
+"3 0.456250 0.407801 0.197500 0.283688"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss193.txt",
+"sil": [
+"3 0.183333 0.536250 0.280000 0.197500",
+"3 0.651667 0.285000 0.416667 0.290000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss194.txt",
+"sil": [
+"3 0.478750 0.292135 0.037500 0.067416",
+"1 0.522452 0.234963 0.043563 0.074410"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss196.txt",
+"sil": [
+"3 0.393688 0.765000 0.235880 0.280000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss198.txt",
+"sil": [
+"3 0.516250 0.451111 0.442500 0.733333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss20.txt",
+"sil": [
+"3 0.460674 0.230000 0.224719 0.160000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss200.txt",
+"sil": [
+"3 0.490033 0.402500 0.215947 0.155000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss204.txt",
+"sil": [
+"3 0.238750 0.603383 0.112500 0.206767",
+"3 0.390000 0.462406 0.095000 0.150376",
+"3 0.590000 0.402256 0.080000 0.120301",
+"3 0.090000 0.473684 0.045000 0.097744"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss206.txt",
+"sil": [
+"3 0.255000 0.325503 0.100000 0.147651",
+"3 0.471250 0.293624 0.087500 0.137584",
+"3 0.735000 0.197987 0.120000 0.161074",
+"3 0.563750 0.308725 0.022500 0.040268"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss209.txt",
+"sil": [
+"3 0.885000 0.645238 0.080000 0.185714"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss21.txt",
+"sil": [
+"3 0.186250 0.781938 0.172500 0.356828",
+"3 0.543750 0.480176 0.142500 0.273128",
+"3 0.836250 0.321586 0.117500 0.220264"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss212.txt",
+"sil": [
+"3 0.531835 0.262500 0.202247 0.150000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss213.txt",
+"sil": [
+"3 0.393688 0.620000 0.368771 0.325000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss215.txt",
+"sil": [
+"3 0.291250 0.295000 0.207500 0.215000",
+"3 0.700000 0.332500 0.175000 0.190000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss219.txt",
+"sil": [
+"3 0.380000 0.591760 0.160000 0.269663",
+"3 0.736250 0.455056 0.142500 0.220974"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss22.txt",
+"sil": [
+"3 0.566250 0.533582 0.217500 0.313433"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss223.txt",
+"sil": [
+"3 0.386250 0.468889 0.057500 0.120000",
+"3 0.697500 0.264444 0.025000 0.048889"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss225.txt",
+"sil": [
+"3 0.561462 0.701250 0.352159 0.367500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss226.txt",
+"sil": [
+"0 0.502176 0.661302 0.143340 0.226138",
+"0 0.860648 0.537100 0.078855 0.167512"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss227.txt",
+"sil": [
+"3 0.716250 0.380150 0.067500 0.108614",
+"3 0.433750 0.342697 0.052500 0.086142",
+"3 0.200000 0.316479 0.040000 0.048689"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss229.txt",
+"sil": [
+"3 0.275000 0.320796 0.090000 0.137168",
+"3 0.575000 0.460177 0.060000 0.115044",
+"3 0.607500 0.674779 0.060000 0.128319",
+"3 0.766250 0.435841 0.067500 0.101770",
+"3 0.601250 0.057522 0.027500 0.070796",
+"3 0.960000 0.210177 0.070000 0.137168",
+"3 0.470000 0.110619 0.020000 0.061947"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss23.txt",
+"sil": [
+"3 0.536250 0.342809 0.132500 0.190635"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss232.txt",
+"sil": [
+"3 0.568750 0.283333 0.027500 0.046667",
+"3 0.606250 0.296667 0.022500 0.040000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss233.txt",
+"sil": [
+"3 0.403631 0.393750 0.198324 0.202500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss235.txt",
+"sil": [
+"3 0.565000 0.371667 0.025000 0.050000",
+"3 0.638750 0.373333 0.042500 0.040000",
+"3 0.673750 0.361667 0.022500 0.036667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss237.txt",
+"sil": [
+"3 0.528750 0.224719 0.102500 0.172285"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss238.txt",
+"sil": [
+"3 0.088750 0.277154 0.042500 0.074906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss241.txt",
+"sil": [
+"3 0.522500 0.526190 0.185000 0.347619"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss243.txt",
+"sil": [
+"3 0.528239 0.390000 0.312292 0.315000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss244.txt",
+"sil": [
+"3 0.495000 0.381679 0.135000 0.229008"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss245.txt",
+"sil": [
+"3 0.456250 0.661905 0.072500 0.142857",
+"3 0.593750 0.804762 0.052500 0.114286"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss246.txt",
+"sil": [
+"3 0.630000 0.381250 0.070000 0.100000",
+"3 0.505000 0.437500 0.050000 0.062500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss251.txt",
+"sil": [
+"3 0.167500 0.412621 0.055000 0.135922",
+"3 0.343750 0.247573 0.062500 0.145631",
+"3 0.547500 0.383495 0.060000 0.145631",
+"3 0.581250 0.788835 0.082500 0.160194",
+"3 0.665000 0.131068 0.055000 0.135922",
+"3 0.768750 0.422330 0.057500 0.145631",
+"3 0.861250 0.655340 0.057500 0.155340"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss259.txt",
+"sil": [
+"3 0.352159 0.648750 0.252492 0.232500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss26.txt",
+"sil": [
+"3 0.308750 0.366250 0.252500 0.297500",
+"3 0.715000 0.488750 0.205000 0.217500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss260.txt",
+"sil": [
+"3 0.721250 0.506667 0.037500 0.053333",
+"3 0.190000 0.576667 0.055000 0.080000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss261.txt",
+"sil": [
+"3 0.746835 0.638750 0.145570 0.107500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss262.txt",
+"sil": [
+"3 0.682724 0.618750 0.362126 0.342500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss263.txt",
+"sil": [
+"3 0.475000 0.555755 0.130000 0.219424",
+"3 0.833750 0.555755 0.142500 0.233813"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss264.txt",
+"sil": [
+"3 0.448750 0.121723 0.072500 0.108614",
+"3 0.428750 0.908240 0.307500 0.183521",
+"3 0.743750 0.419476 0.112500 0.179775",
+"3 0.647500 0.123596 0.075000 0.112360",
+"3 0.890000 0.112360 0.090000 0.134831"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss265.txt",
+"sil": [
+"3 0.335000 0.400749 0.075000 0.142322"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss273.txt",
+"sil": [
+"3 0.445183 0.525000 0.352159 0.335000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss280.txt",
+"sil": [
+"3 0.607500 0.209738 0.035000 0.052434"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss281.txt",
+"sil": [
+"3 0.486711 0.666250 0.322259 0.312500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss286.txt",
+"sil": [
+"3 0.236250 0.303333 0.092500 0.126667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss287.txt",
+"sil": [
+"3 0.246250 0.438750 0.317500 0.347500",
+"3 0.761250 0.486250 0.282500 0.297500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss290.txt",
+"sil": [
+"3 0.496250 0.212687 0.072500 0.111940",
+"3 0.713750 0.291045 0.052500 0.097015",
+"3 0.666250 0.330224 0.052500 0.048507",
+"3 0.258750 0.378731 0.072500 0.108209",
+"3 0.358750 0.376866 0.052500 0.089552"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss291.txt",
+"sil": [
+"3 0.558140 0.772500 0.212625 0.250000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss292.txt",
+"sil": [
+"3 0.511250 0.355000 0.077500 0.123333",
+"3 0.402500 0.290000 0.085000 0.146667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss297.txt",
+"sil": [
+"3 0.165000 0.635747 0.080000 0.140271",
+"3 0.338750 0.524887 0.062500 0.126697",
+"3 0.402500 0.036199 0.020000 0.036199",
+"3 0.458750 0.054299 0.017500 0.045249",
+"3 0.543750 0.253394 0.052500 0.108597",
+"3 0.571250 0.427602 0.062500 0.122172",
+"3 0.653750 0.248869 0.057500 0.108597"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss3.txt",
+"sil": [
+"3 0.290000 0.219557 0.020000 0.062731",
+"3 0.893750 0.173432 0.032500 0.088561",
+"0 0.404851 0.569300 0.047069 0.087208",
+"0 0.607045 0.508803 0.033198 0.065745",
+"0 0.628861 0.542987 0.031704 0.052790",
+"1 0.410245 0.204800 0.070540 0.070553",
+"0 0.747611 0.622453 0.028480 0.073373",
+"1 0.624307 0.219781 0.087717 0.108166",
+"1 0.259796 0.161736 0.067867 0.073722",
+"1 0.741484 0.208900 0.078325 0.071548",
+"1 0.198080 0.185935 0.055247 0.055284"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss301.txt",
+"sil": [
+"3 0.541250 0.397778 0.057500 0.111111",
+"3 0.538750 0.935556 0.122500 0.128889",
+"3 0.410000 0.091111 0.045000 0.084444"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss302.txt",
+"sil": [
+"3 0.551250 0.648230 0.107500 0.199115"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss303.txt",
+"sil": [
+"1 0.247627 0.254981 0.067892 0.081370"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss304.txt",
+"sil": [
+"1 0.546214 0.402930 0.140406 0.173563"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss305.txt",
+"sil": [
+"3 0.783750 0.485000 0.037500 0.043333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss307.txt",
+"sil": [
+"3 0.493750 0.371681 0.257500 0.495575"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss308.txt",
+"sil": [
+"3 0.695000 0.432500 0.040000 0.095000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss31.txt",
+"sil": [
+"3 0.608750 0.477528 0.172500 0.280899",
+"3 0.432500 0.365169 0.145000 0.280899"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss310.txt",
+"sil": [
+"3 0.081250 0.170412 0.057500 0.101124",
+"3 0.185000 0.181648 0.055000 0.086142"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss311.txt",
+"sil": [
+"3 0.117500 0.184109 0.080000 0.104651"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss313.txt",
+"sil": [
+"3 0.565000 0.370000 0.415000 0.545000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss327.txt",
+"sil": [
+"3 0.658750 0.578853 0.132500 0.175627"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss328.txt",
+"sil": [
+"3 0.446844 0.511250 0.348837 0.327500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss332.txt",
+"sil": [
+"3 0.378738 0.665000 0.345515 0.265000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss335.txt",
+"sil": [
+"3 0.227575 0.557500 0.375415 0.350000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss339.txt",
+"sil": [
+"3 0.336250 0.641250 0.227500 0.232500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss341.txt",
+"sil": [
+"3 0.377076 0.643750 0.308970 0.302500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss347.txt",
+"sil": [
+"3 0.518727 0.307500 0.273408 0.165000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss349.txt",
+"sil": [
+"3 0.156250 0.733209 0.137500 0.197761"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss350.txt",
+"sil": [
+"3 0.306250 0.280899 0.052500 0.082397",
+"3 0.711250 0.168539 0.067500 0.097378"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss354.txt",
+"sil": [
+"3 0.046250 0.593333 0.072500 0.106667",
+"3 0.197500 0.431667 0.035000 0.043333",
+"3 0.172500 0.351667 0.020000 0.030000",
+"3 0.777500 0.403333 0.020000 0.033333",
+"3 0.962500 0.393333 0.020000 0.033333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss355.txt",
+"sil": [
+"3 0.471761 0.711250 0.259136 0.267500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss356.txt",
+"sil": [
+"3 0.549834 0.600000 0.348837 0.310000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss359.txt",
+"sil": [
+"3 0.653750 0.305310 0.047500 0.088496",
+"3 0.712500 0.323009 0.055000 0.097345"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss362.txt",
+"sil": [
+"3 0.285000 0.616364 0.265000 0.381818",
+"3 0.541250 0.620000 0.207500 0.316364",
+"3 0.745000 0.490909 0.200000 0.327273"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss363.txt",
+"sil": [
+"3 0.860000 0.223350 0.085000 0.203046",
+"3 0.905000 0.545685 0.085000 0.208122"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss365.txt",
+"sil": [
+"3 0.563750 0.579167 0.087500 0.133333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss367.txt",
+"sil": [
+"0 0.725419 0.703954 0.057427 0.078461"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss368.txt",
+"sil": [
+"3 0.911250 0.187266 0.052500 0.104869"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss37.txt",
+"sil": [
+"3 0.448505 0.468750 0.378738 0.387500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss373.txt",
+"sil": [
+"3 0.403320 0.364706 0.072266 0.100000",
+"3 0.886719 0.242647 0.054688 0.079412"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss374.txt",
+"sil": [
+"3 0.497500 0.150000 0.080000 0.125000",
+"3 0.100000 0.425000 0.060000 0.091667",
+"3 0.268750 0.318750 0.077500 0.104167"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss378.txt",
+"sil": [
+"3 0.337500 0.590426 0.115000 0.223404",
+"3 0.652500 0.436170 0.120000 0.223404"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss380.txt",
+"sil": [
+"3 0.338870 0.711250 0.365449 0.372500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss382.txt",
+"sil": [
+"3 0.182500 0.360000 0.045000 0.086667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss383.txt",
+"sil": [
+"3 0.465116 0.615000 0.332226 0.315000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss384.txt",
+"sil": [
+"3 0.162921 0.627500 0.048689 0.035000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss386.txt",
+"sil": [
+"3 0.792500 0.291045 0.015000 0.022388"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss387.txt",
+"sil": [
+"3 0.570000 0.411504 0.095000 0.176991"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss388.txt",
+"sil": [
+"3 0.285000 0.442222 0.040000 0.102222",
+"3 0.335000 0.502222 0.060000 0.097778",
+"3 0.673750 0.462222 0.047500 0.097778",
+"3 0.931250 0.324444 0.027500 0.053333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss389.txt",
+"sil": [
+"3 0.661250 0.358333 0.142500 0.183333",
+"3 0.872500 0.118333 0.095000 0.116667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss390.txt",
+"sil": [
+"3 0.520000 0.460000 0.055000 0.080000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss392.txt",
+"sil": [
+"3 0.575000 0.518051 0.310000 0.487365"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss393.txt",
+"sil": [
+"3 0.256250 0.367500 0.292500 0.295000",
+"3 0.757500 0.813750 0.310000 0.322500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss398.txt",
+"sil": [
+"3 0.505000 0.513393 0.245000 0.300595"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss4.txt",
+"sil": [
+"3 0.408638 0.632500 0.352159 0.340000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss40.txt",
+"sil": [
+"3 0.213750 0.413858 0.102500 0.176030",
+"3 0.693750 0.374532 0.097500 0.172285"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss401.txt",
+"sil": [
+"3 0.891250 0.291071 0.052500 0.139286",
+"0 0.521426 0.752915 0.074815 0.087491"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss403.txt",
+"sil": [
+"3 0.490033 0.720000 0.342193 0.310000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss405.txt",
+"sil": [
+"3 0.470100 0.792500 0.269103 0.265000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss408.txt",
+"sil": [
+"3 0.033750 0.355556 0.062500 0.124444",
+"3 0.078750 0.264444 0.062500 0.120000",
+"3 0.413750 0.340000 0.072500 0.111111",
+"3 0.181250 0.377778 0.107500 0.186667",
+"3 0.528750 0.346667 0.082500 0.124444",
+"3 0.816250 0.420000 0.087500 0.155556"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss409.txt",
+"sil": [
+"3 0.436877 0.660000 0.269103 0.280000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss41.txt",
+"sil": [
+"3 0.155000 0.638790 0.060000 0.103203",
+"3 0.655000 0.637011 0.045000 0.071174"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss410.txt",
+"sil": [
+"3 0.383750 0.825843 0.072500 0.101124",
+"3 0.313750 0.541199 0.047500 0.071161",
+"3 0.211250 0.322097 0.022500 0.037453",
+"3 0.768750 0.466292 0.082500 0.108614",
+"3 0.933750 0.533708 0.037500 0.086142",
+"3 0.313750 0.260300 0.022500 0.048689",
+"3 0.095000 0.340824 0.020000 0.059925",
+"3 0.227500 0.215356 0.020000 0.033708",
+"1 0.768559 0.376439 0.087197 0.097312",
+"4 0.311630 0.630634 0.079598 0.183109"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss411.txt",
+"sil": [
+"4 0.837585 0.559396 0.161707 0.406315"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss414.txt",
+"sil": [
+"3 0.332500 0.440000 0.070000 0.160000",
+"3 0.282500 0.226667 0.050000 0.080000",
+"3 0.820000 0.135556 0.070000 0.137778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss415.txt",
+"sil": [
+"3 0.440199 0.451250 0.308970 0.267500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss417.txt",
+"sil": [
+"3 0.551495 0.672500 0.338870 0.345000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss418.txt",
+"sil": [
+"3 0.133750 0.724444 0.022500 0.044444"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss419.txt",
+"sil": [
+"3 0.522472 0.153750 0.086142 0.077500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss421.txt",
+"sil": [
+"3 0.202500 0.359551 0.080000 0.134831",
+"3 0.503750 0.232210 0.097500 0.157303",
+"3 0.556250 0.335206 0.052500 0.078652",
+"3 0.803750 0.275281 0.097500 0.153558"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss422.txt",
+"sil": [
+"3 0.198750 0.221250 0.172500 0.207500",
+"3 0.717500 0.773750 0.315000 0.312500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss423.txt",
+"sil": [
+"3 0.023750 0.250000 0.032500 0.066372",
+"3 0.135000 0.112832 0.060000 0.128319",
+"3 0.261250 0.327434 0.022500 0.070796",
+"3 0.657500 0.230088 0.035000 0.070796",
+"3 0.706250 0.238938 0.032500 0.070796",
+"3 0.927500 0.276549 0.025000 0.066372"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss424.txt",
+"sil": [
+"3 0.568750 0.486891 0.027500 0.037453",
+"3 0.907500 0.503745 0.025000 0.033708"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss425.txt",
+"sil": [
+"3 0.690000 0.485000 0.365000 0.360000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss427.txt",
+"sil": [
+"3 0.377500 0.452381 0.155000 0.323810",
+"3 0.567500 0.357143 0.055000 0.104762",
+"3 0.867500 0.211905 0.240000 0.414286"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss428.txt",
+"sil": [
+"3 0.313750 0.535581 0.047500 0.074906",
+"3 0.382500 0.825843 0.075000 0.101124",
+"3 0.770000 0.464419 0.080000 0.104869",
+"3 0.935000 0.535581 0.040000 0.074906",
+"3 0.313750 0.262172 0.022500 0.044944",
+"3 0.152500 0.254682 0.025000 0.044944",
+"3 0.210000 0.322097 0.025000 0.037453",
+"3 0.096250 0.344569 0.022500 0.037453",
+"3 0.225000 0.217228 0.020000 0.029963",
+"1 0.768559 0.376439 0.087197 0.097312",
+"4 0.311630 0.630634 0.079598 0.183109"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss43.txt",
+"sil": [
+"3 0.541353 0.192500 0.210526 0.155000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss433.txt",
+"sil": [
+"3 0.588040 0.642500 0.299003 0.330000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss435.txt",
+"sil": [
+"3 0.446250 0.242908 0.072500 0.124113",
+"3 0.620000 0.171986 0.095000 0.166667",
+"3 0.692500 0.255319 0.070000 0.106383"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss437.txt",
+"sil": [
+"3 0.243750 0.247191 0.077500 0.172285",
+"3 0.347500 0.453184 0.040000 0.074906",
+"3 0.375000 0.458801 0.025000 0.063670",
+"3 0.546250 0.464419 0.067500 0.112360",
+"3 0.722500 0.436330 0.065000 0.108614"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss438.txt",
+"sil": [
+"0 0.224371 0.399566 0.029147 0.049874",
+"0 0.184909 0.394908 0.028902 0.059686"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss444.txt",
+"sil": [
+"3 0.911250 0.685328 0.092500 0.142857"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss445.txt",
+"sil": [
+"3 0.090000 0.451311 0.095000 0.123596",
+"3 0.706250 0.297753 0.077500 0.131086",
+"3 0.852500 0.177903 0.045000 0.101124",
+"3 0.966250 0.189139 0.047500 0.086142"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss446.txt",
+"sil": [
+"3 0.473000 0.435000 0.634000 0.674000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss451.txt",
+"sil": [
+"3 0.326250 0.064103 0.052500 0.076923",
+"3 0.496250 0.421245 0.072500 0.117216"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss452.txt",
+"sil": [
+"3 0.140000 0.252595 0.085000 0.138408",
+"3 0.356250 0.280277 0.067500 0.103806",
+"3 0.717500 0.328720 0.075000 0.110727"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss453.txt",
+"sil": [
+"3 0.587500 0.261667 0.030000 0.096667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss454.txt",
+"sil": [
+"3 0.497500 0.553957 0.280000 0.410072"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss460.txt",
+"sil": [
+"3 0.160000 0.279026 0.030000 0.041199"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss461.txt",
+"sil": [
+"3 0.601250 0.772388 0.112500 0.164179",
+"3 0.955000 0.238806 0.065000 0.126866"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss462.txt",
+"sil": [
+"3 0.498134 0.138750 0.108209 0.087500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss463.txt",
+"sil": [
+"3 0.539726 0.408750 0.334247 0.312500",
+"0 0.788181 0.658842 0.246097 0.239049"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss466.txt",
+"sil": [
+"3 0.241250 0.320225 0.127500 0.191011",
+"3 0.423750 0.531835 0.137500 0.187266",
+"3 0.718750 0.294007 0.112500 0.191011"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss467.txt",
+"sil": [
+"3 0.192500 0.372414 0.105000 0.131034",
+"3 0.495000 0.270690 0.085000 0.113793"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss468.txt",
+"sil": [
+"3 0.523256 0.521250 0.382060 0.322500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss469.txt",
+"sil": [
+"3 0.511250 0.461409 0.192500 0.251678",
+"3 0.711250 0.498322 0.152500 0.157718"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss47.txt",
+"sil": [
+"3 0.546250 0.505597 0.332500 0.533582",
+"0 0.583934 0.600839 0.233535 0.317968"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss477.txt",
+"sil": [
+"3 0.742500 0.065543 0.045000 0.063670",
+"3 0.822500 0.166667 0.050000 0.063670",
+"3 0.795000 0.627341 0.050000 0.041199"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss478.txt",
+"sil": [
+"3 0.241250 0.431250 0.302500 0.352500",
+"3 0.760000 0.480000 0.290000 0.290000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss481.txt",
+"sil": [
+"3 0.060000 0.365169 0.055000 0.078652"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss485.txt",
+"sil": [
+"3 0.609635 0.833750 0.275748 0.267500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss486.txt",
+"sil": [
+"3 0.240000 0.417051 0.010000 0.013825",
+"3 0.382500 0.373272 0.055000 0.101382"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss487.txt",
+"sil": [
+"3 0.215000 0.363296 0.175000 0.269663",
+"3 0.471250 0.410112 0.147500 0.228464",
+"3 0.606250 0.411985 0.137500 0.217228",
+"3 0.796250 0.331461 0.152500 0.228464"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss49.txt",
+"sil": [
+"3 0.902500 0.500000 0.045000 0.093333",
+"3 0.076250 0.280000 0.052500 0.080000",
+"3 0.330000 0.344444 0.045000 0.084444"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss490.txt",
+"sil": [
+"3 0.493355 0.536250 0.421927 0.327500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss491.txt",
+"sil": [
+"3 0.573090 0.495000 0.315615 0.330000",
+"0 0.362779 0.784127 0.169826 0.195607"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss492.txt",
+"sil": [
+"3 0.367110 0.540000 0.335548 0.310000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss5.txt",
+"sil": [
+"3 0.348750 0.281955 0.107500 0.157895",
+"3 0.675000 0.439850 0.105000 0.165414"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss500.txt",
+"sil": [
+"3 0.546512 0.747500 0.342193 0.345000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss505.txt",
+"sil": [
+"3 0.430712 0.406250 0.411985 0.277500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss506.txt",
+"sil": [
+"3 0.351000 0.348000 0.386000 0.380000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss507.txt",
+"sil": [
+"3 0.476250 0.575000 0.297500 0.600000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss511.txt",
+"sil": [
+"3 0.491250 0.479592 0.222500 0.278912"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss512.txt",
+"sil": [
+"3 0.980000 0.182143 0.040000 0.092857"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss514.txt",
+"sil": [
+"3 0.088750 0.331461 0.037500 0.078652"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss516.txt",
+"sil": [
+"3 0.250000 0.426667 0.055000 0.133333",
+"3 0.357500 0.342222 0.075000 0.133333",
+"3 0.420000 0.311111 0.050000 0.106667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss52.txt",
+"sil": [
+"3 0.196250 0.046667 0.027500 0.048889",
+"3 0.293750 0.064444 0.012500 0.040000",
+"3 0.513750 0.211111 0.042500 0.093333",
+"3 0.638750 0.044444 0.027500 0.053333",
+"3 0.681250 0.380000 0.062500 0.102222",
+"3 0.688750 0.182222 0.027500 0.071111",
+"3 0.683750 0.526667 0.027500 0.075556",
+"3 0.897500 0.264444 0.035000 0.102222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss520.txt",
+"sil": [
+"3 0.325581 0.596250 0.372093 0.327500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss523.txt",
+"sil": [
+"3 0.575000 0.500000 0.190000 0.280899"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss524.txt",
+"sil": [
+"3 0.563750 0.452055 0.072500 0.109589"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss525.txt",
+"sil": [
+"0 0.620896 0.765331 0.288088 0.446902"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss529.txt",
+"sil": [
+"3 0.071250 0.318584 0.082500 0.123894",
+"3 0.373750 0.300885 0.072500 0.132743",
+"3 0.508750 0.396018 0.022500 0.039823",
+"3 0.902500 0.243363 0.125000 0.203540",
+"1 0.060093 0.220997 0.106748 0.161224"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss53.txt",
+"sil": [
+"3 0.231250 0.331858 0.052500 0.106195",
+"3 0.512500 0.190265 0.055000 0.115044",
+"3 0.542500 0.484513 0.085000 0.163717"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss533.txt",
+"sil": [
+"3 0.508306 0.687500 0.345515 0.360000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss534.txt",
+"sil": [
+"3 0.156250 0.543071 0.017500 0.037453",
+"3 0.195000 0.627341 0.035000 0.048689",
+"3 0.775000 0.531835 0.015000 0.022472"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss536.txt",
+"sil": [
+"3 0.504983 0.556250 0.299003 0.322500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss539.txt",
+"sil": [
+"3 0.150000 0.056180 0.025000 0.037453",
+"3 0.243750 0.310861 0.032500 0.044944",
+"3 0.081250 0.295880 0.037500 0.052434",
+"3 0.443750 0.565543 0.037500 0.067416",
+"3 0.801250 0.550562 0.037500 0.059925",
+"3 0.816250 0.029963 0.022500 0.044944",
+"3 0.958750 0.353933 0.037500 0.041199"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss54.txt",
+"sil": [
+"3 0.345000 0.224719 0.095000 0.149813",
+"3 0.530000 0.333333 0.075000 0.157303"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss541.txt",
+"sil": [
+"3 0.526578 0.536250 0.362126 0.352500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss545.txt",
+"sil": [
+"3 0.093750 0.213483 0.042500 0.074906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss546.txt",
+"sil": [
+"3 0.277409 0.610000 0.375415 0.335000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss547.txt",
+"sil": [
+"3 0.808750 0.217228 0.042500 0.074906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss551.txt",
+"sil": [
+"3 0.153750 0.290262 0.102500 0.161049",
+"3 0.418750 0.475655 0.092500 0.142322",
+"3 0.681250 0.617978 0.087500 0.142322",
+"3 0.900000 0.601124 0.090000 0.131086",
+"3 0.555000 0.492509 0.095000 0.131086"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss553.txt",
+"sil": [
+"3 0.581395 0.603750 0.212625 0.257500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss554.txt",
+"sil": [
+"3 0.450000 0.236655 0.065000 0.117438",
+"3 0.617500 0.169039 0.090000 0.167260",
+"3 0.692500 0.259786 0.060000 0.113879"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss555.txt",
+"sil": [
+"3 0.426250 0.466667 0.042500 0.088889"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss556.txt",
+"sil": [
+"3 0.231250 0.340909 0.057500 0.106061"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss557.txt",
+"sil": [
+"3 0.383721 0.605000 0.382060 0.375000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss558.txt",
+"sil": [
+"3 0.741250 0.316372 0.047500 0.084071",
+"3 0.961250 0.440265 0.067500 0.137168"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss559.txt",
+"sil": [
+"3 0.195000 0.798828 0.070000 0.113281",
+"3 0.305000 0.744141 0.130000 0.230469",
+"3 0.693750 0.564453 0.102500 0.160156",
+"3 0.757500 0.195312 0.035000 0.054688"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss563.txt",
+"sil": [
+"3 0.342500 0.573333 0.335000 0.675556"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss564.txt",
+"sil": [
+"3 0.092500 0.342920 0.060000 0.119469",
+"3 0.350000 0.241150 0.060000 0.084071",
+"3 0.548750 0.369469 0.067500 0.084071",
+"3 0.381250 0.099558 0.022500 0.039823",
+"3 0.826250 0.289823 0.067500 0.101770",
+"3 0.778750 0.210177 0.042500 0.101770"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss566.txt",
+"sil": [
+"3 0.506250 0.288333 0.037500 0.110000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss568.txt",
+"sil": [
+"3 0.490033 0.628750 0.308970 0.282500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss569.txt",
+"sil": [
+"3 0.447500 0.544248 0.090000 0.230088"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss570.txt",
+"sil": [
+"3 0.405000 0.546992 0.070000 0.116541",
+"3 0.617500 0.528195 0.070000 0.109023"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss576.txt",
+"sil": [
+"3 0.356250 0.381356 0.187500 0.288136"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss577.txt",
+"sil": [
+"3 0.980000 0.288390 0.040000 0.112360",
+"3 0.223750 0.284644 0.022500 0.037453"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss579.txt",
+"sil": [
+"3 0.561250 0.668142 0.102500 0.212389"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss581.txt",
+"sil": [
+"3 0.466777 0.667500 0.362126 0.365000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss583.txt",
+"sil": [
+"3 0.175000 0.420000 0.180000 0.333333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss588.txt",
+"sil": [
+"3 0.476250 0.318352 0.042500 0.119850"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss59.txt",
+"sil": [
+"0 0.660532 0.570629 0.023454 0.051622"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss590.txt",
+"sil": [
+"3 0.395349 0.631250 0.352159 0.317500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss595.txt",
+"sil": [
+"4 0.409701 0.482084 0.124012 0.285626"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss596.txt",
+"sil": [
+"3 0.546512 0.597500 0.421927 0.440000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss598.txt",
+"sil": [
+"3 0.551495 0.697500 0.365449 0.380000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss6.txt",
+"sil": [
+"3 0.534167 0.444444 0.221667 0.395062"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss60.txt",
+"sil": [
+"3 0.425249 0.600000 0.332226 0.320000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss601.txt",
+"sil": [
+"3 0.445183 0.578750 0.332226 0.342500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss603.txt",
+"sil": [
+"3 0.090000 0.201439 0.020000 0.028777",
+"3 0.076250 0.706835 0.027500 0.032374",
+"3 0.223750 0.285971 0.017500 0.025180",
+"3 0.455000 0.019784 0.010000 0.017986",
+"3 0.546250 0.035971 0.012500 0.021583",
+"3 0.511250 0.080935 0.012500 0.010791",
+"3 0.535000 0.203237 0.010000 0.017986",
+"3 0.630000 0.012590 0.015000 0.017986",
+"3 0.642500 0.091727 0.015000 0.025180",
+"3 0.705000 0.095324 0.015000 0.025180",
+"3 0.711250 0.206835 0.017500 0.025180",
+"3 0.606250 0.397482 0.022500 0.032374",
+"3 0.606250 0.764388 0.032500 0.046763",
+"3 0.768750 0.014388 0.017500 0.021583",
+"3 0.822500 0.079137 0.015000 0.028777",
+"3 0.823750 0.145683 0.012500 0.025180",
+"3 0.698750 0.428058 0.022500 0.035971",
+"3 0.728750 0.541367 0.022500 0.039568",
+"3 0.968750 0.985612 0.037500 0.028777",
+"3 0.911250 0.809353 0.032500 0.043165",
+"3 0.946250 0.537770 0.027500 0.039568",
+"3 0.997500 0.492806 0.010000 0.035971",
+"3 0.900000 0.480216 0.020000 0.017986",
+"3 0.873750 0.325540 0.022500 0.032374",
+"3 0.911250 0.276978 0.012500 0.021583",
+"3 0.857500 0.226619 0.020000 0.028777",
+"3 0.897500 0.075540 0.015000 0.021583",
+"3 0.932500 0.055755 0.015000 0.017986"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss604.txt",
+"sil": [
+"3 0.242500 0.369469 0.120000 0.225664",
+"3 0.688750 0.296460 0.142500 0.238938"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss606.txt",
+"sil": [
+"3 0.600000 0.443820 0.080000 0.123596",
+"3 0.363750 0.514981 0.062500 0.086142",
+"4 0.612109 0.723873 0.192694 0.386807"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss61.txt",
+"sil": [
+"3 0.322500 0.060440 0.060000 0.069597",
+"3 0.347500 0.186813 0.070000 0.102564",
+"3 0.497500 0.419414 0.070000 0.113553"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss616.txt",
+"sil": [
+"3 0.485000 0.468165 0.045000 0.074906",
+"3 0.506250 0.428839 0.027500 0.086142",
+"3 0.615000 0.440075 0.025000 0.048689",
+"3 0.693750 0.331461 0.052500 0.093633",
+"3 0.993750 0.380150 0.017500 0.071161"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss617.txt",
+"sil": [
+"3 0.501250 0.395990 0.217500 0.250627"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss62.txt",
+"sil": [
+"3 0.485050 0.670000 0.438538 0.440000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss620.txt",
+"sil": [
+"3 0.773750 0.561798 0.027500 0.044944",
+"4 0.551419 0.484544 0.143085 0.281877"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss621.txt",
+"sil": [
+"3 0.856250 0.413717 0.217500 0.420354"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss623.txt",
+"sil": [
+"3 0.042500 0.881633 0.065000 0.114286",
+"3 0.375000 0.926531 0.070000 0.106122",
+"3 0.566250 0.826531 0.072500 0.102041",
+"3 0.498750 0.430612 0.057500 0.093878",
+"3 0.483750 0.279592 0.062500 0.085714",
+"3 0.491250 0.151020 0.057500 0.073469",
+"3 0.661250 0.273469 0.052500 0.089796",
+"3 0.746250 0.271429 0.057500 0.093878",
+"3 0.892500 0.346939 0.060000 0.081633"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss625.txt",
+"sil": [
+"3 0.543750 0.440433 0.132500 0.187726"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss628.txt",
+"sil": [
+"3 0.188750 0.375954 0.027500 0.041985"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss632.txt",
+"sil": [
+"3 0.488764 0.235000 0.273408 0.185000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss633.txt",
+"sil": [
+"3 0.741250 0.410000 0.137500 0.130000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss635.txt",
+"sil": [
+"3 0.516611 0.537500 0.508306 0.515000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss636.txt",
+"sil": [
+"3 0.103750 0.353333 0.022500 0.040000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss637.txt",
+"sil": [
+"3 0.442500 0.172566 0.075000 0.132743",
+"3 0.685000 0.219027 0.065000 0.119469",
+"0 0.790034 0.716247 0.035766 0.080195"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss639.txt",
+"sil": [
+"3 0.482500 0.342920 0.035000 0.137168"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss642.txt",
+"sil": [
+"3 0.375000 0.105000 0.178571 0.165000",
+"3 0.634921 0.322500 0.174603 0.145000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss643.txt",
+"sil": [
+"3 0.510000 0.512500 0.365000 0.395000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss644.txt",
+"sil": [
+"3 0.372093 0.668750 0.398671 0.347500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss645.txt",
+"sil": [
+"3 0.375415 0.633750 0.398671 0.347500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss646.txt",
+"sil": [
+"3 0.485050 0.652500 0.365449 0.365000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss648.txt",
+"sil": [
+"3 0.523750 0.161049 0.077500 0.142322"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss650.txt",
+"sil": [
+"3 0.492509 0.258750 0.176030 0.152500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss654.txt",
+"sil": [
+"3 0.550562 0.331250 0.441948 0.312500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss656.txt",
+"sil": [
+"3 0.407500 0.279592 0.040000 0.077551",
+"3 0.651250 0.332653 0.037500 0.077551",
+"3 0.713750 0.355102 0.052500 0.081633"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss662.txt",
+"sil": [
+"3 0.902500 0.210728 0.055000 0.091954",
+"1 0.542152 0.168775 0.070668 0.126346"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss666.txt",
+"sil": [
+"3 0.155000 0.210000 0.205000 0.340000",
+"3 0.588750 0.506667 0.237500 0.346667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss667.txt",
+"sil": [
+"0 0.797851 0.828801 0.104438 0.246864",
+"0 0.413593 0.447493 0.122332 0.249086"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss668.txt",
+"sil": [
+"3 0.247508 0.752500 0.242525 0.265000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss669.txt",
+"sil": [
+"3 0.465000 0.527500 0.530000 0.450000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss67.txt",
+"sil": [
+"0 0.389529 0.401306 0.032155 0.052709"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss671.txt",
+"sil": [
+"3 0.362126 0.633750 0.365449 0.367500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss674.txt",
+"sil": [
+"3 0.406250 0.328889 0.042500 0.080000",
+"3 0.651250 0.395556 0.042500 0.088889",
+"3 0.713750 0.417778 0.057500 0.106667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss675.txt",
+"sil": [
+"3 0.534884 0.517500 0.378738 0.345000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss676.txt",
+"sil": [
+"3 0.086250 0.528090 0.072500 0.127341",
+"3 0.502500 0.462547 0.045000 0.086142"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss678.txt",
+"sil": [
+"3 0.940000 0.540000 0.065000 0.155556"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss680.txt",
+"sil": [
+"3 0.090000 0.331461 0.040000 0.093633"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss69.txt",
+"sil": [
+"3 0.531250 0.475783 0.337500 0.421652"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss690.txt",
+"sil": [
+"3 0.407500 0.281633 0.045000 0.065306",
+"3 0.653750 0.334694 0.047500 0.089796",
+"3 0.715000 0.355102 0.055000 0.097959",
+"3 0.720000 0.214286 0.030000 0.069388"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss691.txt",
+"sil": [
+"3 0.681250 0.346442 0.072500 0.131086",
+"3 0.545000 0.294007 0.070000 0.108614",
+"3 0.438750 0.299625 0.062500 0.104869",
+"3 0.307500 0.205993 0.055000 0.089888"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss692.txt",
+"sil": [
+"3 0.388704 0.702500 0.292359 0.270000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss693.txt",
+"sil": [
+"3 0.381720 0.138750 0.118280 0.082500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss695.txt",
+"sil": [
+"3 0.615000 0.395131 0.030000 0.056180",
+"3 0.580000 0.428839 0.030000 0.056180"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss697.txt",
+"sil": [
+"3 0.235000 0.498333 0.275000 0.443333",
+"3 0.758750 0.550000 0.322500 0.466667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss699.txt",
+"sil": [
+"3 0.656250 0.577061 0.127500 0.179211"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss703.txt",
+"sil": [
+"3 0.095000 0.400749 0.105000 0.164794",
+"3 0.476250 0.410112 0.082500 0.138577",
+"3 0.562500 0.316479 0.065000 0.116105",
+"3 0.877500 0.426966 0.100000 0.157303",
+"3 0.763750 0.820225 0.127500 0.164794"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss707.txt",
+"sil": [
+"3 0.410299 0.605000 0.395349 0.405000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss709.txt",
+"sil": [
+"3 0.312292 0.596250 0.299003 0.277500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss71.txt",
+"sil": [
+"3 0.126250 0.688889 0.162500 0.320000",
+"3 0.413750 0.431111 0.127500 0.240000",
+"3 0.717500 0.520000 0.285000 0.480000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss711.txt",
+"sil": [
+"3 0.095000 0.201413 0.040000 0.063604",
+"3 0.492500 0.194346 0.055000 0.084806"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss712.txt",
+"sil": [
+"3 0.433555 0.667500 0.269103 0.270000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss713.txt",
+"sil": [
+"3 0.740000 0.437716 0.260000 0.391003"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss719.txt",
+"sil": [
+"3 0.165000 0.429204 0.070000 0.097345",
+"3 0.402500 0.418142 0.050000 0.119469",
+"3 0.610000 0.424779 0.075000 0.132743",
+"3 0.812500 0.362832 0.090000 0.185841",
+"3 0.945000 0.524336 0.025000 0.039823",
+"1 0.158571 0.353523 0.084292 0.115170"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss723.txt",
+"sil": [
+"3 0.348750 0.780973 0.112500 0.207965",
+"3 0.633750 0.380531 0.052500 0.106195",
+"3 0.683750 0.066372 0.022500 0.044248",
+"3 0.371250 0.183628 0.037500 0.101770"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss724.txt",
+"sil": [
+"3 0.788750 0.128333 0.062500 0.096667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss726.txt",
+"sil": [
+"0 0.600340 0.590162 0.046987 0.071466"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss727.txt",
+"sil": [
+"3 0.382060 0.596250 0.338870 0.312500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss732.txt",
+"sil": [
+"3 0.882500 0.218284 0.030000 0.055970",
+"3 0.611250 0.238806 0.072500 0.111940",
+"3 0.407500 0.212687 0.060000 0.082090"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss735.txt",
+"sil": [
+"3 0.898750 0.266667 0.037500 0.071111"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss736.txt",
+"sil": [
+"3 0.479401 0.145000 0.104869 0.090000",
+"3 0.756554 0.195000 0.142322 0.105000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss737.txt",
+"sil": [
+"3 0.092500 0.278761 0.045000 0.070796"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss738.txt",
+"sil": [
+"3 0.256250 0.235955 0.102500 0.149813",
+"3 0.568750 0.181648 0.082500 0.161049"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss739.txt",
+"sil": [
+"3 0.386250 0.382743 0.147500 0.243363"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss74.txt",
+"sil": [
+"3 0.047500 0.593023 0.085000 0.122924",
+"3 0.172500 0.350498 0.025000 0.029900",
+"3 0.023750 0.362126 0.022500 0.026578",
+"3 0.198750 0.430233 0.037500 0.043189",
+"3 0.378750 0.368771 0.017500 0.019934",
+"3 0.543750 0.445183 0.062500 0.086379",
+"3 0.728750 0.363787 0.017500 0.016611",
+"3 0.777500 0.400332 0.020000 0.029900",
+"3 0.962500 0.388704 0.030000 0.033223"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss742.txt",
+"sil": [
+"3 0.677741 0.563750 0.345515 0.372500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss744.txt",
+"sil": [
+"4 0.924777 0.367256 0.039514 0.123501"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss745.txt",
+"sil": [
+"3 0.612957 0.695000 0.255814 0.250000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss749.txt",
+"sil": [
+"3 0.752988 0.501250 0.087649 0.052500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss753.txt",
+"sil": [
+"3 0.545000 0.586142 0.100000 0.153558",
+"3 0.377500 0.479401 0.015000 0.037453",
+"3 0.655000 0.468165 0.015000 0.037453",
+"3 0.738750 0.479401 0.012500 0.029963",
+"3 0.940000 0.458801 0.010000 0.026217"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss754.txt",
+"sil": [
+"3 0.435000 0.473783 0.045000 0.078652",
+"3 0.542500 0.380150 0.055000 0.093633"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss755.txt",
+"sil": [
+"3 0.103750 0.484513 0.027500 0.101770"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss760.txt",
+"sil": [
+"3 0.558750 0.802222 0.062500 0.182222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss763.txt",
+"sil": [
+"3 0.495000 0.504444 0.215000 0.368889"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss764.txt",
+"sil": [
+"3 0.308970 0.711250 0.312292 0.302500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss765.txt",
+"sil": [
+"3 0.352159 0.637500 0.332226 0.295000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss766.txt",
+"sil": [
+"3 0.455150 0.602500 0.338870 0.320000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss768.txt",
+"sil": [
+"3 0.145000 0.135556 0.045000 0.084444",
+"3 0.528750 0.202222 0.037500 0.075556",
+"0 0.656265 0.745799 0.035116 0.057174"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss77.txt",
+"sil": [
+"0 0.368423 0.846878 0.066668 0.129690",
+"0 0.542222 0.732096 0.084304 0.170240"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss771.txt",
+"sil": [
+"3 0.418750 0.370787 0.137500 0.217228",
+"3 0.807500 0.453184 0.215000 0.329588"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss776.txt",
+"sil": [
+"3 0.071250 0.344569 0.067500 0.097378",
+"3 0.756250 0.402622 0.072500 0.146067"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss778.txt",
+"sil": [
+"3 0.181250 0.149813 0.077500 0.142322",
+"3 0.258750 0.477528 0.097500 0.146067",
+"3 0.472500 0.250936 0.065000 0.104869",
+"3 0.593750 0.198502 0.072500 0.127341",
+"3 0.867500 0.436330 0.160000 0.220974"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss780.txt",
+"sil": [
+"3 0.886250 0.335556 0.052500 0.075556",
+"3 0.665000 0.682222 0.175000 0.226667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss781.txt",
+"sil": [
+"3 0.446844 0.665000 0.375415 0.335000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss787.txt",
+"sil": [
+"3 0.123750 0.515625 0.132500 0.211806",
+"3 0.285000 0.473958 0.110000 0.190972",
+"3 0.436250 0.487847 0.137500 0.204861",
+"3 0.665000 0.375000 0.095000 0.166667",
+"3 0.805000 0.453125 0.150000 0.218750"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss789.txt",
+"sil": [
+"3 0.113750 0.152941 0.067500 0.117647"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss790.txt",
+"sil": [
+"3 0.581395 0.558750 0.338870 0.322500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss794.txt",
+"sil": [
+"3 0.252500 0.552500 0.180000 0.210000",
+"3 0.732500 0.581250 0.195000 0.217500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss796.txt",
+"sil": [
+"3 0.827500 0.327715 0.105000 0.168539",
+"3 0.706250 0.451311 0.052500 0.063670",
+"3 0.255000 0.305243 0.050000 0.071161",
+"3 0.931250 0.372659 0.037500 0.056180"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss799.txt",
+"sil": [
+"3 0.137500 0.173333 0.050000 0.073333",
+"3 0.095000 0.800000 0.135000 0.153333",
+"3 0.272500 0.873333 0.125000 0.153333",
+"3 0.786250 0.733333 0.052500 0.066667",
+"0 0.115832 0.369601 0.036552 0.037053"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss8.txt",
+"sil": [
+"3 0.377076 0.820000 0.255814 0.285000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss80.txt",
+"sil": [
+"3 0.631250 0.411504 0.192500 0.345133"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss802.txt",
+"sil": [
+"3 0.120000 0.071161 0.060000 0.074906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss803.txt",
+"sil": [
+"3 0.485000 0.782772 0.165000 0.292135"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss804.txt",
+"sil": [
+"4 0.699027 0.309673 0.068167 0.130657"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss806.txt",
+"sil": [
+"3 0.511250 0.373333 0.082500 0.168889",
+"3 0.651250 0.340000 0.057500 0.102222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss810.txt",
+"sil": [
+"3 0.536545 0.846250 0.362126 0.307500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss811.txt",
+"sil": [
+"3 0.522472 0.356250 0.625468 0.477500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss813.txt",
+"sil": [
+"3 0.576115 0.489837 0.632546 0.573171"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss82.txt",
+"sil": [
+"3 0.042500 0.284444 0.050000 0.097778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss822.txt",
+"sil": [
+"3 0.466250 0.408889 0.032500 0.053333",
+"1 0.927460 0.345509 0.058209 0.094992"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss824.txt",
+"sil": [
+"3 0.280000 0.507491 0.045000 0.078652",
+"3 0.448750 0.543071 0.047500 0.082397",
+"3 0.677500 0.505618 0.050000 0.074906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss827.txt",
+"sil": [
+"3 0.373754 0.563750 0.428571 0.407500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss833.txt",
+"sil": [
+"3 0.466250 0.424779 0.182500 0.353982"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss838.txt",
+"sil": [
+"3 0.656146 0.606250 0.368771 0.407500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss839.txt",
+"sil": [
+"1 0.541972 0.167198 0.071321 0.124413"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss84.txt",
+"sil": [
+"3 0.378906 0.468927 0.109375 0.169492",
+"3 0.793945 0.437853 0.091797 0.163842"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss844.txt",
+"sil": [
+"3 0.727500 0.177778 0.070000 0.142222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss845.txt",
+"sil": [
+"3 0.466777 0.628750 0.262458 0.272500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss847.txt",
+"sil": [
+"3 0.043750 0.951327 0.072500 0.088496",
+"3 0.563750 0.904867 0.072500 0.128319",
+"3 0.500000 0.415929 0.060000 0.106195",
+"3 0.483750 0.223451 0.062500 0.092920",
+"3 0.488750 0.068584 0.057500 0.075221",
+"3 0.662500 0.223451 0.055000 0.110619",
+"3 0.642500 0.488938 0.055000 0.101770",
+"3 0.750000 0.221239 0.060000 0.115044",
+"3 0.896250 0.320796 0.067500 0.101770",
+"3 0.935000 0.683628 0.065000 0.101770"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss848.txt",
+"sil": [
+"3 0.906250 0.115672 0.072500 0.171642",
+"3 0.896250 0.298507 0.012500 0.029851"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss85.txt",
+"sil": [
+"3 0.529963 0.276250 0.430712 0.282500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss852.txt",
+"sil": [
+"3 0.631086 0.301250 0.220974 0.132500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss86.txt",
+"sil": [
+"3 0.123750 0.503333 0.137500 0.200000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss87.txt",
+"sil": [
+"3 0.564784 0.838750 0.272425 0.257500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss88.txt",
+"sil": [
+"3 0.320598 0.600000 0.362126 0.320000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss90.txt",
+"sil": [
+"3 0.582500 0.275281 0.095000 0.168539",
+"3 0.547500 0.561798 0.100000 0.179775",
+"3 0.812500 0.204120 0.070000 0.131086",
+"3 0.705000 0.164794 0.050000 0.082397"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss91.txt",
+"sil": [
+"3 0.350000 0.362222 0.145000 0.297778",
+"3 0.560000 0.097778 0.120000 0.186667",
+"3 0.686250 0.457778 0.152500 0.337778",
+"3 0.790000 0.635556 0.130000 0.373333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss92.txt",
+"sil": [
+"3 0.535000 0.426966 0.175000 0.262172",
+"3 0.852500 0.445693 0.090000 0.179775",
+"3 0.907500 0.486891 0.035000 0.097378"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss98.txt",
+"sil": [
+"3 0.901250 0.348315 0.082500 0.097378"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss99.txt",
+"sil": [
+"3 0.343750 0.471910 0.192500 0.292135"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-10609091.txt",
+"sil": [
+"3 0.444214 0.491029 0.042480 0.067375"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-12091691.txt",
+"sil": [
+"3 0.520928 0.454601 0.072490 0.041254"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-13757429.txt",
+"sil": [
+"3 0.682155 0.363499 0.017983 0.021116"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-13757442.txt",
+"sil": [
+"3 0.539298 0.208522 0.050176 0.087481"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-13757443.txt",
+"sil": [
+"3 0.627641 0.372832 0.016851 0.013386"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-14036795.txt",
+"sil": [
+"3 0.207558 0.238400 0.073185 0.053600"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15016516.txt",
+"sil": [
+"3 0.908167 0.122500 0.183667 0.244500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15016522.txt",
+"sil": [
+"3 0.613250 0.265333 0.247000 0.116333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15016528.txt",
+"sil": [
+"3 0.193617 0.350651 0.030128 0.064080",
+"3 0.155915 0.369415 0.019745 0.047485",
+"3 0.801617 0.381159 0.026723 0.050038"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15056625.txt",
+"sil": [
+"3 0.665799 0.181231 0.342593 0.192323"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15534817.txt",
+"sil": [
+"3 0.414977 0.239500 0.017786 0.029000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15947456.txt",
+"sil": [
+"3 0.286173 0.487770 0.090736 0.092376"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-16045333.txt",
+"sil": [
+"3 0.509654 0.441652 0.017604 0.039182"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-16045335.txt",
+"sil": [
+"3 0.720260 0.408648 0.017143 0.055317"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-16139708.txt",
+"sil": [
+"3 0.470250 0.367100 0.237500 0.157000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-16144873.txt",
+"sil": [
+"3 0.831375 0.604500 0.075250 0.061667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-16144874.txt",
+"sil": [
+"3 0.744417 0.306500 0.014167 0.044500",
+"3 0.183667 0.782250 0.049000 0.046500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-2260934.txt",
+"sil": [
+"2 0.255894 0.473045 0.511239 0.945724"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3250709.txt",
+"sil": [
+"3 0.322828 0.269364 0.115741 0.165331"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3957980.txt",
+"sil": [
+"3 0.499230 0.404517 0.043292 0.047741"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3957986.txt",
+"sil": [
+"3 0.468262 0.205431 0.064269 0.030682"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3957989.txt",
+"sil": [
+"3 0.473978 0.413811 0.045517 0.041742"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3957992.txt",
+"sil": [
+"3 0.482245 0.206135 0.041905 0.036607"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-3957993.txt",
+"sil": [
+"3 0.538857 0.283978 0.045478 0.033717"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4098577.txt",
+"sil": [
+"3 0.390676 0.097486 0.303746 0.183832"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4226259.txt",
+"sil": [
+"3 0.778446 0.552644 0.096635 0.186538"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4353582.txt",
+"sil": [
+"2 0.747437 0.455200 0.503662 0.871582"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4421492.txt",
+"sil": [
+"3 0.033293 0.325721 0.066587 0.080929"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4421500.txt",
+"sil": [
+"3 0.585256 0.458053 0.121795 0.149760"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4421546.txt",
+"sil": [
+"3 0.620192 0.523958 0.078846 0.033494"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4489421.txt",
+"sil": [
+"3 0.465741 0.412575 0.070027 0.059759",
+"3 0.699215 0.406237 0.047993 0.049899"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491856.txt",
+"sil": [
+"3 0.371474 0.218870 0.143269 0.233413"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491873.txt",
+"sil": [
+"3 0.554207 0.308494 0.258413 0.168269"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491879.txt",
+"sil": [
+"3 0.636859 0.234976 0.102885 0.177163"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491880.txt",
+"sil": [
+"3 0.566947 0.252244 0.274760 0.166987"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491881.txt",
+"sil": [
+"3 0.823157 0.325240 0.155609 0.228846"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491911.txt",
+"sil": [
+"3 0.713061 0.292668 0.100481 0.192067"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491914.txt",
+"sil": [
+"3 0.320192 0.355288 0.234615 0.138462"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491916.txt",
+"sil": [
+"3 0.684615 0.369551 0.256250 0.249038"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491917.txt",
+"sil": [
+"3 0.657772 0.376202 0.077404 0.150000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4491921.txt",
+"sil": [
+"3 0.755632 0.283546 0.115246 0.224290"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492074.txt",
+"sil": [
+"3 0.844631 0.610577 0.156250 0.157692",
+"3 0.503526 0.312019 0.082051 0.101923",
+"3 0.303205 0.181250 0.066346 0.057212",
+"3 0.250641 0.101082 0.051603 0.049279"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492075.txt",
+"sil": [
+"3 0.665986 0.444631 0.306010 0.106891",
+"3 0.776803 0.141827 0.117548 0.057692"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492077.txt",
+"sil": [
+"3 0.553526 0.592548 0.095833 0.095673",
+"3 0.654407 0.345433 0.060737 0.075000",
+"3 0.670673 0.224760 0.048718 0.022596"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492078.txt",
+"sil": [
+"3 0.548077 0.441346 0.126442 0.053526",
+"3 0.628726 0.285817 0.084375 0.046955"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492080.txt",
+"sil": [
+"3 0.423878 0.192788 0.067949 0.088462",
+"3 0.666747 0.502404 0.130609 0.173558"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492081.txt",
+"sil": [
+"3 0.489663 0.521474 0.140865 0.081410",
+"3 0.491466 0.094231 0.073317 0.036538"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492082.txt",
+"sil": [
+"3 0.564303 0.631731 0.158894 0.108654"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492083.txt",
+"sil": [
+"3 0.678140 0.689041 0.122271 0.079795"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492084.txt",
+"sil": [
+"3 0.343433 0.358939 0.131686 0.178517",
+"3 0.691435 0.225495 0.048070 0.059421"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492086.txt",
+"sil": [
+"3 0.476522 0.369712 0.171635 0.276442"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492088.txt",
+"sil": [
+"3 0.231490 0.158774 0.170673 0.317067"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492089.txt",
+"sil": [
+"3 0.403686 0.295192 0.143590 0.229327"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492090.txt",
+"sil": [
+"3 0.461378 0.650000 0.151603 0.179327"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492119.txt",
+"sil": [
+"3 0.645553 0.569551 0.124279 0.074359",
+"3 0.584976 0.452404 0.073798 0.047756"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492120.txt",
+"sil": [
+"3 0.557212 0.630208 0.140385 0.071314",
+"3 0.283173 0.553846 0.057212 0.051282"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492121.txt",
+"sil": [
+"3 0.270433 0.367548 0.134135 0.175481"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492122.txt",
+"sil": [
+"3 0.747596 0.353686 0.145673 0.104487"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4492124.txt",
+"sil": [
+"3 0.556651 0.493750 0.124519 0.149519"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4562883.txt",
+"sil": [
+"3 0.295033 0.625757 0.069242 0.049091",
+"3 0.491972 0.460312 0.059709 0.029327"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4571558.txt",
+"sil": [
+"3 0.485114 0.503308 0.076474 0.058572"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-4727214.txt",
+"sil": [
+"3 0.675121 0.402576 0.057367 0.039050"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5206955.txt",
+"sil": [
+"3 0.706473 0.783259 0.426339 0.152232"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5327866.txt",
+"sil": [
+"3 0.690532 0.187422 0.096082 0.055815",
+"3 0.507229 0.131141 0.050840 0.066698"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5463575.txt",
+"sil": [
+"3 0.354430 0.470612 0.061213 0.127926"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5684642.txt",
+"sil": [
+"3 0.656982 0.272139 0.080610 0.109133"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726690.txt",
+"sil": [
+"3 0.575025 0.371246 0.291037 0.181586"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726692.txt",
+"sil": [
+"3 0.552471 0.188112 0.304000 0.187715"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726694.txt",
+"sil": [
+"3 0.605413 0.258146 0.240266 0.127404"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726696.txt",
+"sil": [
+"3 0.466034 0.480051 0.178821 0.070525"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726697.txt",
+"sil": [
+"3 0.564919 0.220645 0.156786 0.093440"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726700.txt",
+"sil": [
+"3 0.899951 0.324044 0.150559 0.089617",
+"3 0.297232 0.474044 0.116561 0.109290"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726701.txt",
+"sil": [
+"3 0.527315 0.333073 0.126852 0.081250"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726702.txt",
+"sil": [
+"3 0.925201 0.273825 0.059934 0.057075"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726703.txt",
+"sil": [
+"3 0.544476 0.346326 0.194757 0.100606"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726704.txt",
+"sil": [
+"3 0.581944 0.292708 0.276852 0.152604"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726706.txt",
+"sil": [
+"3 0.475915 0.475887 0.271676 0.125440"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726707.txt",
+"sil": [
+"3 0.448311 0.451915 0.214826 0.129362"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726709.txt",
+"sil": [
+"3 0.458564 0.659072 0.496233 0.251737"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726711.txt",
+"sil": [
+"3 0.811266 0.445558 0.267694 0.137053"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726715.txt",
+"sil": [
+"3 0.519676 0.270833 0.287500 0.174479"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726782.txt",
+"sil": [
+"3 0.383708 0.614728 0.174316 0.400174"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726783.txt",
+"sil": [
+"3 0.499064 0.837821 0.250000 0.324357"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726784.txt",
+"sil": [
+"3 0.672388 0.403829 0.094565 0.184266"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726785.txt",
+"sil": [
+"3 0.489419 0.831779 0.270526 0.336443"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726786.txt",
+"sil": [
+"3 0.445500 0.631130 0.187889 0.372907"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726787.txt",
+"sil": [
+"3 0.406133 0.399391 0.062633 0.134822",
+"3 0.665960 0.301972 0.069157 0.112206"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726789.txt",
+"sil": [
+"3 0.345170 0.451491 0.082098 0.145960",
+"3 0.632025 0.162033 0.017592 0.075007"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726791.txt",
+"sil": [
+"3 0.551676 0.498843 0.202311 0.361690"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726792.txt",
+"sil": [
+"3 0.562907 0.475260 0.112142 0.230035"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726793.txt",
+"sil": [
+"3 0.391683 0.319300 0.089030 0.160012",
+"3 0.732829 0.265480 0.048991 0.052373"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726795.txt",
+"sil": [
+"3 0.373861 0.415365 0.148438 0.235822"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726797.txt",
+"sil": [
+"3 0.573500 0.426847 0.158398 0.237485"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726798.txt",
+"sil": [
+"3 0.684896 0.341001 0.068359 0.104456"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726799.txt",
+"sil": [
+"3 0.727737 0.334358 0.074074 0.146620",
+"3 0.344198 0.395961 0.067819 0.139303"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726800.txt",
+"sil": [
+"3 0.470947 0.472222 0.058431 0.110532",
+"3 0.652995 0.421296 0.060872 0.103009"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726801.txt",
+"sil": [
+"3 0.527181 0.309028 0.189779 0.197338"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726810.txt",
+"sil": [
+"3 0.502767 0.313513 0.187826 0.319155"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726834.txt",
+"sil": [
+"3 0.395508 0.610677 0.193034 0.418692"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726838.txt",
+"sil": [
+"3 0.649902 0.515770 0.172201 0.417535"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5726840.txt",
+"sil": [
+"3 0.783366 0.275174 0.095052 0.177083",
+"3 0.343180 0.381221 0.101074 0.180845"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953543.txt",
+"sil": [
+"3 0.680517 0.348057 0.191538 0.121453"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953550.txt",
+"sil": [
+"3 0.565557 0.321887 0.187305 0.112730"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953555.txt",
+"sil": [
+"3 0.861126 0.030072 0.167280 0.060144"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953570.txt",
+"sil": [
+"3 0.807069 0.071347 0.267059 0.142366"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953580.txt",
+"sil": [
+"3 0.735337 0.026603 0.113942 0.052885"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5953581.txt",
+"sil": [
+"3 0.563865 0.204764 0.280134 0.213845"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-5999846.txt",
+"sil": [
+"2 0.554583 0.500125 0.568500 0.999750"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6129119.txt",
+"sil": [
+"3 0.038584 0.435293 0.019748 0.023468"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6161659.txt",
+"sil": [
+"3 0.355692 0.456473 0.057812 0.068899"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6475733.txt",
+"sil": [
+"3 0.159361 0.440549 0.137987 0.074449"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6475741.txt",
+"sil": [
+"3 0.199134 0.386520 0.049784 0.056740",
+"3 0.433442 0.332490 0.020563 0.021684",
+"3 0.516775 0.379292 0.094156 0.064691",
+"3 0.688853 0.339537 0.041126 0.021323",
+"3 0.756223 0.356523 0.073052 0.034333",
+"3 0.846591 0.339357 0.047078 0.032526"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6711680.txt",
+"sil": [
+"3 0.864319 0.387038 0.031616 0.043208"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6711696.txt",
+"sil": [
+"3 0.623779 0.149670 0.109375 0.128341"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6711698.txt",
+"sil": [
+"3 0.884155 0.070042 0.172607 0.139718"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6711700.txt",
+"sil": [
+"3 0.564514 0.119392 0.035767 0.078008"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6712949.txt",
+"sil": [
+"3 0.588318 0.432705 0.029907 0.069584"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6712955.txt",
+"sil": [
+"3 0.197451 0.451625 0.074187 0.061185",
+"3 0.200829 0.213384 0.030465 0.033270"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6790042.txt",
+"sil": [
+"3 0.467750 0.339250 0.075833 0.091000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6790049.txt",
+"sil": [
+"3 0.607566 0.492765 0.070244 0.054836"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6998867.txt",
+"sil": [
+"3 0.431058 0.308571 0.109923 0.121162"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7014342.txt",
+"sil": [
+"2 0.397417 0.500000 0.794500 0.999500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7256897.txt",
+"sil": [
+"2 0.311192 0.296161 0.522315 0.592322"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7579306.txt",
+"sil": [
+"2 0.817071 0.572925 0.365858 0.854150"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7648240.txt",
+"sil": [
+"3 0.178667 0.396000 0.130333 0.181500",
+"3 0.627833 0.298625 0.108667 0.148250"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7648509.txt",
+"sil": [
+"3 0.401706 0.287799 0.085721 0.184651",
+"3 0.670676 0.383076 0.097966 0.114136"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7652382.txt",
+"sil": [
+"3 0.621187 0.445709 0.068599 0.097428"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7652391.txt",
+"sil": [
+"5 0.583185 0.639397 0.071429 0.097991"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-7697342.txt",
+"sil": [
+"3 0.227385 0.386879 0.034265 0.040570"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8278931.txt",
+"sil": [
+"3 0.191457 0.542721 0.097043 0.121088",
+"3 0.481770 0.210204 0.090332 0.144490",
+"3 0.788228 0.572381 0.095229 0.146667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8761652.txt",
+"sil": [
+"3 0.015165 0.256568 0.029965 0.042967"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8761657.txt",
+"sil": [
+"3 0.742280 0.301998 0.037822 0.050082",
+"3 0.700164 0.331828 0.030331 0.023810",
+"3 0.515165 0.295840 0.028321 0.036672",
+"3 0.289786 0.345375 0.054449 0.060208",
+"3 0.121688 0.276820 0.025215 0.036946",
+"3 0.050429 0.294882 0.038005 0.049535"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8832033.txt",
+"sil": [
+"3 0.400128 0.798520 0.063048 0.092654"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8877378.txt",
+"sil": [
+"3 0.624882 0.260067 0.026179 0.029362",
+"3 0.575472 0.246854 0.017925 0.027265",
+"3 0.545873 0.206166 0.010613 0.017198",
+"3 0.326179 0.252517 0.016981 0.031040",
+"3 0.233491 0.336409 0.039151 0.070470",
+"3 0.353774 0.226930 0.013208 0.026846",
+"3 0.382075 0.192114 0.007547 0.019295"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8942556.txt",
+"sil": [
+"3 0.663000 0.289464 0.057000 0.064492",
+"3 0.445500 0.249156 0.054000 0.075366"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8942630.txt",
+"sil": [
+"3 0.338500 0.838583 0.041500 0.130109"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8942645.txt",
+"sil": [
+"3 0.472875 0.409261 0.107250 0.170604"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8961553.txt",
+"sil": [
+"3 0.312977 0.535891 0.055444 0.036025"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8961617.txt",
+"sil": [
+"3 0.536623 0.230347 0.217359 0.086670"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8961622.txt",
+"sil": [
+"3 0.678990 0.336393 0.073177 0.195448"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-9057191.txt",
+"sil": [
+"3 0.638018 0.280220 0.067091 0.244505"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-9227080.txt",
+"sil": [
+"3 0.433366 0.377232 0.158399 0.130952"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_07509.txt",
+"sil": [
+"0 0.886856 0.047370 0.124884 0.094545",
+"0 0.684686 0.347320 0.050747 0.114396"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_07773.txt",
+"sil": [
+"0 0.062484 0.750338 0.024800 0.028783"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_08131.txt",
+"sil": [
+"0 0.535197 0.379983 0.039296 0.034313"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_08426.txt",
+"sil": [
+"0 0.362577 0.101948 0.327488 0.180588"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_00163.txt",
+"sil": [
+"0 0.574840 0.771455 0.103671 0.097984",
+"0 0.623889 0.849151 0.068987 0.092216"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_00457.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.552060 0.217871 0.054819 0.070766",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_00701.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.845037 0.627865 0.130898 0.082662",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_01198.txt",
+"sil": [
+"0 0.675263 0.956935 0.095495 0.085761"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_01211.txt",
+"sil": [
+"0 0.583393 0.451777 0.045047 0.049544"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_01890.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.077941 0.821040 0.135015 0.186668",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02026.txt",
+"sil": [
+"0 0.581484 0.612568 0.112692 0.133265"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02101.txt",
+"sil": [
+"1 0.314063 0.496094 0.156250 0.276562"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02545.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.610684 0.610743 0.117365 0.126614",
+"5"
+],
+[
+"0 0.316914 0.713309 0.113458 0.086746",
+"5"
+],
+[
+"0 0.517821 0.727616 0.083523 0.068773",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02586.txt",
+"sil": [
+"0 0.549836 0.522238 0.066581 0.080990"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02674.txt",
+"sil": [
+"0 0.453455 0.534578 0.074502 0.081189"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02796.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.232183 0.248857 0.210727 0.123592",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03413.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.253116 0.617315 0.065446 0.112392",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03542.txt",
+"sil": [
+"3 0.217931 0.310857 0.046888 0.063083"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03768.txt",
+"sil": [
+"0 0.505814 0.245456 0.096796 0.143762"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04080.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.767503 0.573512 0.115104 0.082922",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04295.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.416162 0.753879 0.249344 0.220489",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04326.txt",
+"sil": [
+"3 0.797008 0.015273 0.072428 0.030545"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04383.txt",
+"sil": [
+"3 0.682037 0.230247 0.063824 0.041957"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04478.txt",
+"sil": [
+"0 0.750729 0.499094 0.036195 0.042737"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04504.txt",
+"sil": [
+"0 0.896311 0.478889 0.046640 0.049034"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04786.txt",
+"sil": [
+"3 0.469648 0.279166 0.121400 0.213902",
+"3 0.201567 0.206957 0.137309 0.272854"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_04949.txt",
+"sil": [
+"3 0.124865 0.616829 0.056416 0.052778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_05201.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.464238 0.655930 0.078016 0.082873",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_05234.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.125372 0.753139 0.097246 0.091709",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_05641.txt",
+"sil": [
+"3 0.274166 0.056040 0.328825 0.112079"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_06117.txt",
+"sil": [
+"3 0.514025 0.568744 0.223258 0.283422"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_06610.txt",
+"sil": [
+"0 0.747921 0.794306 0.156721 0.120823"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_06659.txt",
+"sil": [
+"0 0.481128 0.674710 0.106438 0.130754"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_09413.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.391848 0.194457 0.078108 0.113893",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_09666.txt",
+"sil": [
+"0 0.419099 0.474286 0.049710 0.064368"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_09887.txt",
+"sil": [
+"0 0.303932 0.747426 0.064629 0.067319"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_10034.txt",
+"sil": [
+"3 0.527288 0.114164 0.295916 0.228327"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_10252.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.593351 0.693969 0.104058 0.151360",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_10430.txt",
+"sil": [
+"0 0.315659 0.409169 0.052019 0.056170"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss101.txt",
+"sil": [
+"3 0.352159 0.867500 0.385382 0.265000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss105.txt",
+"sil": [
+"3 0.488750 0.646067 0.087500 0.220974",
+"3 0.740000 0.464419 0.080000 0.157303",
+"3 0.122500 0.410112 0.080000 0.161049",
+"3 0.117500 0.874532 0.090000 0.235955"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss116.txt",
+"sil": [
+"3 0.332500 0.466667 0.085000 0.151111",
+"3 0.441250 0.437778 0.082500 0.173333",
+"3 0.633750 0.288889 0.092500 0.195556"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss140.txt",
+"sil": [
+"3 0.281250 0.601124 0.377500 0.647940",
+"3 0.682500 0.691011 0.315000 0.528090"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss143.txt",
+"sil": [
+"3 0.491694 0.666250 0.305648 0.332500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss145.txt",
+"sil": [
+"1 0.258025 0.367705 0.085725 0.089990"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss153.txt",
+"sil": [
+"3 0.251250 0.121269 0.057500 0.085821"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss158.txt",
+"sil": [
+"3 0.307500 0.230216 0.050000 0.086331",
+"3 0.468750 0.276978 0.037500 0.050360",
+"3 0.425000 0.262590 0.020000 0.035971"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss195.txt",
+"sil": [
+"3 0.532500 0.626250 0.460000 0.527500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss199.txt",
+"sil": [
+"3 0.690000 0.483696 0.025000 0.047101",
+"0 0.794974 0.654798 0.022553 0.043414"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss201.txt",
+"sil": [
+"3 0.113750 0.223451 0.047500 0.092920",
+"3 0.328750 0.446903 0.152500 0.274336",
+"3 0.610000 0.482301 0.105000 0.159292",
+"3 0.635000 0.176991 0.070000 0.106195",
+"3 0.755000 0.323009 0.080000 0.150442"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss202.txt",
+"sil": [
+"3 0.265000 0.385000 0.070000 0.110000",
+"3 0.898750 0.558333 0.057500 0.090000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss203.txt",
+"sil": [
+"3 0.060000 0.188889 0.065000 0.128889",
+"3 0.280000 0.242222 0.060000 0.111111",
+"3 0.791250 0.235556 0.062500 0.097778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss205.txt",
+"sil": [
+"3 0.401993 0.737500 0.232558 0.255000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss214.txt",
+"sil": [
+"3 0.408750 0.422179 0.062500 0.097276",
+"3 0.633750 0.474708 0.062500 0.101167",
+"3 0.622500 0.336576 0.025000 0.035019"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss221.txt",
+"sil": [
+"3 0.552500 0.686667 0.065000 0.113333",
+"3 0.931250 0.780000 0.112500 0.113333",
+"3 0.957500 0.521667 0.030000 0.036667",
+"3 0.578750 0.520000 0.012500 0.020000",
+"3 0.395000 0.531667 0.015000 0.023333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss222.txt",
+"sil": [
+"3 0.406250 0.283186 0.042500 0.088496",
+"3 0.651250 0.347345 0.042500 0.092920",
+"3 0.715000 0.369469 0.055000 0.110619"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss234.txt",
+"sil": [
+"3 0.293750 0.473333 0.027500 0.048889",
+"3 0.985000 0.566667 0.030000 0.048889",
+"0 0.477719 0.690941 0.064746 0.136534"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss268.txt",
+"sil": [
+"3 0.491111 0.266250 0.333333 0.152500",
+"3 0.095556 0.203750 0.102222 0.052500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss274.txt",
+"sil": [
+"3 0.670000 0.416981 0.190000 0.305660"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss277.txt",
+"sil": [
+"3 0.157500 0.291111 0.020000 0.040000",
+"3 0.338750 0.251111 0.027500 0.048889",
+"3 0.863750 0.246667 0.037500 0.075556",
+"3 0.977500 0.368889 0.015000 0.026667",
+"1 0.868954 0.199496 0.061486 0.080623"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss282.txt",
+"sil": [
+"3 0.101250 0.786517 0.162500 0.307116",
+"3 0.693750 0.769663 0.062500 0.153558",
+"3 0.681250 0.629213 0.037500 0.067416"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss284.txt",
+"sil": [
+"3 0.355000 0.150442 0.055000 0.106195",
+"3 0.860000 0.269912 0.155000 0.309735"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss285.txt",
+"sil": [
+"3 0.343750 0.625468 0.357500 0.509363"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss293.txt",
+"sil": [
+"3 0.070000 0.458478 0.115000 0.211073",
+"3 0.427500 0.539792 0.140000 0.186851",
+"3 0.731250 0.316609 0.127500 0.176471",
+"3 0.243750 0.344291 0.137500 0.183391"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss294.txt",
+"sil": [
+"3 0.175000 0.292531 0.035000 0.095436",
+"3 0.352500 0.379668 0.050000 0.087137",
+"3 0.531250 0.369295 0.052500 0.091286",
+"3 0.760000 0.346473 0.055000 0.095436",
+"3 0.871250 0.352697 0.027500 0.116183",
+"3 0.665000 0.327801 0.010000 0.024896",
+"3 0.708750 0.311203 0.012500 0.024896"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss298.txt",
+"sil": [
+"3 0.715000 0.340426 0.190000 0.312057"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss314.txt",
+"sil": [
+"3 0.048750 0.228464 0.092500 0.209738",
+"3 0.190000 0.226592 0.085000 0.168539",
+"3 0.462500 0.305243 0.080000 0.153558",
+"3 0.910000 0.284644 0.080000 0.142322"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss318.txt",
+"sil": [
+"3 0.815000 0.325221 0.055000 0.128319",
+"1 0.353863 0.251556 0.078623 0.085212"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss319.txt",
+"sil": [
+"3 0.180000 0.288000 0.020000 0.040000",
+"3 0.542500 0.310000 0.040000 0.076000",
+"3 0.733750 0.362000 0.042500 0.068000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss325.txt",
+"sil": [
+"3 0.087500 0.455056 0.045000 0.063670",
+"3 0.927500 0.308989 0.060000 0.123596"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss331.txt",
+"sil": [
+"3 0.091250 0.303371 0.057500 0.089888",
+"3 0.617500 0.436330 0.090000 0.153558",
+"3 0.893750 0.528090 0.117500 0.164794",
+"3 0.875000 0.217228 0.040000 0.067416",
+"3 0.030000 0.612360 0.055000 0.116105"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss333.txt",
+"sil": [
+"3 0.426910 0.666250 0.348837 0.317500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss334.txt",
+"sil": [
+"3 0.290000 0.322115 0.100000 0.169872",
+"3 0.533750 0.394231 0.102500 0.147436",
+"3 0.705000 0.410256 0.115000 0.147436"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss346.txt",
+"sil": [
+"3 0.243750 0.168449 0.217500 0.240642",
+"3 0.822500 0.245989 0.285000 0.352941",
+"3 0.311250 0.774064 0.122500 0.189840",
+"3 0.743750 0.808824 0.257500 0.275401"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss357.txt",
+"sil": [
+"3 0.602500 0.255319 0.110000 0.212766"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss36.txt",
+"sil": [
+"3 0.088750 0.168889 0.057500 0.124444",
+"3 0.393750 0.235556 0.062500 0.124444",
+"3 0.513750 0.151111 0.052500 0.106667",
+"3 0.668750 0.288889 0.027500 0.044444",
+"3 0.787500 0.255556 0.020000 0.040000",
+"3 0.862500 0.177778 0.045000 0.080000",
+"3 0.916250 0.166667 0.062500 0.111111"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss364.txt",
+"sil": [
+"3 0.250000 0.282772 0.085000 0.146067",
+"3 0.488750 0.258427 0.082500 0.134831",
+"3 0.697500 0.305243 0.080000 0.146067"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss366.txt",
+"sil": [
+"3 0.226562 0.406863 0.265625 0.526144",
+"3 0.838867 0.434641 0.197266 0.470588"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss39.txt",
+"sil": [
+"3 0.477387 0.363750 0.165829 0.192500",
+"3 0.736181 0.395000 0.271357 0.305000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss412.txt",
+"sil": [
+"3 0.571250 0.357500 0.192500 0.215000",
+"3 0.885000 0.590000 0.185000 0.190000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss430.txt",
+"sil": [
+"3 0.360000 0.385000 0.160000 0.190000",
+"3 0.642500 0.343333 0.185000 0.200000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss459.txt",
+"sil": [
+"3 0.293624 0.230000 0.184564 0.125000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss46.txt",
+"sil": [
+"3 0.396250 0.185841 0.057500 0.097345"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss470.txt",
+"sil": [
+"3 0.272500 0.385000 0.070000 0.140000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss472.txt",
+"sil": [
+"3 0.595000 0.308333 0.090000 0.163333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss484.txt",
+"sil": [
+"0 0.333104 0.734147 0.278443 0.115014",
+"0 0.204716 0.691695 0.133993 0.102390"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss488.txt",
+"sil": [
+"3 0.498750 0.237828 0.057500 0.093633",
+"3 0.131250 0.247191 0.057500 0.089888"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss489.txt",
+"sil": [
+"3 0.140000 0.218009 0.050000 0.085308"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss493.txt",
+"sil": [
+"3 0.405316 0.600000 0.398671 0.375000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss518.txt",
+"sil": [
+"3 0.077500 0.808889 0.020000 0.035556",
+"3 0.093750 0.157778 0.017500 0.040000",
+"3 0.233750 0.264444 0.022500 0.031111",
+"3 0.362500 0.211111 0.025000 0.040000",
+"3 0.256250 0.208889 0.017500 0.035556",
+"3 0.633750 0.882222 0.032500 0.057778",
+"3 0.632500 0.408889 0.025000 0.035556",
+"3 0.653750 0.142222 0.017500 0.035556",
+"3 0.728750 0.448889 0.022500 0.044444",
+"3 0.761250 0.591111 0.022500 0.044444",
+"3 0.710000 0.077778 0.015000 0.031111",
+"3 0.671250 0.020000 0.017500 0.031111",
+"3 0.736250 0.020000 0.012500 0.031111",
+"3 0.897500 0.186667 0.020000 0.035556",
+"3 0.912500 0.313333 0.020000 0.040000",
+"3 0.953750 0.253333 0.012500 0.026667",
+"3 0.860000 0.080000 0.015000 0.026667",
+"3 0.988750 0.588889 0.022500 0.048889",
+"3 0.941250 0.515556 0.022500 0.035556"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss55.txt",
+"sil": [
+"3 0.581395 0.540000 0.392027 0.375000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss58.txt",
+"sil": [
+"3 0.281250 0.239700 0.027500 0.037453"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss582.txt",
+"sil": [
+"3 0.601250 0.545000 0.402500 0.455000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss586.txt",
+"sil": [
+"3 0.321250 0.505618 0.087500 0.217228",
+"3 0.522500 0.522472 0.075000 0.183521",
+"3 0.090000 0.526217 0.070000 0.153558"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss607.txt",
+"sil": [
+"3 0.745000 0.462094 0.295000 0.339350"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss610.txt",
+"sil": [
+"3 0.322500 0.378571 0.060000 0.128571"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss612.txt",
+"sil": [
+"3 0.586250 0.540678 0.307500 0.484746"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss630.txt",
+"sil": [
+"3 0.403654 0.713750 0.196013 0.262500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss649.txt",
+"sil": [
+"3 0.626246 0.793750 0.295681 0.327500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss657.txt",
+"sil": [
+"3 0.082500 0.247191 0.035000 0.059925"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss670.txt",
+"sil": [
+"1 0.460050 0.206192 0.161649 0.240900"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss673.txt",
+"sil": [
+"3 0.123750 0.632759 0.087500 0.127586"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss682.txt",
+"sil": [
+"3 0.515000 0.323105 0.075000 0.119134"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss720.txt",
+"sil": [
+"3 0.137500 0.484163 0.080000 0.307692",
+"3 0.660000 0.597285 0.130000 0.289593"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss721.txt",
+"sil": [
+"3 0.501661 0.662500 0.325581 0.325000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss759.txt",
+"sil": [
+"3 0.288750 0.411985 0.122500 0.224719",
+"3 0.450000 0.498127 0.130000 0.224719"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss783.txt",
+"sil": [
+"3 0.853750 0.140449 0.057500 0.108614"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss784.txt",
+"sil": [
+"3 0.142500 0.335556 0.070000 0.146667",
+"3 0.263750 0.413333 0.072500 0.133333",
+"3 0.313750 0.266667 0.077500 0.151111",
+"3 0.825000 0.386667 0.065000 0.160000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss807.txt",
+"sil": [
+"3 0.552500 0.172285 0.045000 0.089888",
+"3 0.955000 0.123596 0.060000 0.082397"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss81.txt",
+"sil": [
+"3 0.187500 0.416667 0.240000 0.450000",
+"3 0.467500 0.602083 0.210000 0.379167"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss814.txt",
+"sil": [
+"3 0.533223 0.801250 0.308970 0.292500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss826.txt",
+"sil": [
+"3 0.626250 0.335206 0.032500 0.071161"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss828.txt",
+"sil": [
+"3 0.406977 0.621250 0.382060 0.372500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss829.txt",
+"sil": [
+"3 0.326250 0.260000 0.037500 0.070000",
+"3 0.631250 0.262500 0.037500 0.075000",
+"3 0.691250 0.177500 0.042500 0.095000",
+"3 0.895000 0.265000 0.080000 0.200000",
+"3 0.552500 0.180000 0.035000 0.070000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss843.txt",
+"sil": [
+"3 0.075000 0.433750 0.145000 0.207500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss851.txt",
+"sil": [
+"3 0.368771 0.668750 0.299003 0.312500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss89.txt",
+"sil": [
+"3 0.118750 0.428571 0.022500 0.036866",
+"3 0.297500 0.435484 0.025000 0.050691",
+"3 0.321250 0.453917 0.017500 0.032258",
+"3 0.336250 0.513825 0.027500 0.041475",
+"3 0.526250 0.624424 0.042500 0.133641",
+"3 0.423750 0.382488 0.022500 0.036866",
+"3 0.578750 0.437788 0.022500 0.036866",
+"3 0.065000 0.414747 0.015000 0.027650"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-10039997.txt",
+"sil": [
+"3 0.695820 0.463892 0.085913 0.116879",
+"3 0.493421 0.422709 0.038700 0.095418"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-10040012.txt",
+"sil": [
+"3 0.267480 0.463330 0.031187 0.064291"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-10922989.txt",
+"sil": [
+"3 0.651679 0.295065 0.053358 0.051123"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-12935044.txt",
+"sil": [
+"3 0.566057 0.261242 0.084858 0.235137"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-14805033.txt",
+"sil": [
+"3 0.226252 0.315336 0.041394 0.069780"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-16045267.txt",
+"sil": [
+"3 0.480519 0.421869 0.041876 0.050895",
+"3 0.562285 0.313519 0.047972 0.060040"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-17683585.txt",
+"sil": [
+"3 0.165875 0.362250 0.034750 0.022500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-17937672.txt",
+"sil": [
+"3 0.492887 0.258427 0.100979 0.139045",
+"3 0.026003 0.483322 0.051539 0.145014"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-2171409.txt",
+"sil": [
+"2 0.306904 0.506505 0.613556 0.986991"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-2965260.txt",
+"sil": [
+"3 0.311818 0.328394 0.057960 0.103585"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-4571655.txt",
+"sil": [
+"3 0.636984 0.539182 0.089049 0.043862"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-4571661.txt",
+"sil": [
+"3 0.519676 0.290413 0.129051 0.104360"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-4888378.txt",
+"sil": [
+"3 0.496381 0.180106 0.218538 0.259340"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-4888379.txt",
+"sil": [
+"3 0.563170 0.401563 0.107589 0.159077"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-5298215.txt",
+"sil": [
+"3 0.689858 0.408632 0.070697 0.110987"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-6000144.txt",
+"sil": [
+"3 0.275632 0.044984 0.174878 0.089376"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-6044489.txt",
+"sil": [
+"3 0.046160 0.340639 0.091503 0.087662"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-6129876.txt",
+"sil": [
+"3 0.585612 0.302454 0.017362 0.052978",
+"3 0.450309 0.271326 0.012971 0.046393"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-6699396.txt",
+"sil": [
+"3 0.572917 0.459549 0.159375 0.102431"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-6699400.txt",
+"sil": [
+"3 0.639670 0.242708 0.094271 0.120833"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-7230227.txt",
+"sil": [
+"3 0.677625 0.287078 0.067492 0.072979",
+"3 0.358127 0.268637 0.028427 0.050222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-7709129.txt",
+"sil": [
+"5 0.276920 0.508931 0.041932 0.059874"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-7812846.txt",
+"sil": [
+"3 0.360198 0.050095 0.035188 0.053413",
+"3 0.913611 0.087231 0.040455 0.046776"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8105627.txt",
+"sil": [
+"2 0.708491 0.591631 0.104717 0.341455"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8460093.txt",
+"sil": [
+"3 0.322000 0.358417 0.153500 0.094167",
+"3 0.680625 0.444250 0.325750 0.246833"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8475147.txt",
+"sil": [
+"3 0.378362 0.350399 0.134213 0.072806"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8736350.txt",
+"sil": [
+"3 0.474092 0.364717 0.184295 0.306357",
+"3 0.310897 0.544204 0.014601 0.022703",
+"3 0.278134 0.538862 0.009972 0.017361",
+"3 0.243323 0.557025 0.017984 0.024306"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8736362.txt",
+"sil": [
+"3 0.439014 0.354434 0.147970 0.211538",
+"3 0.190171 0.482772 0.022080 0.037660",
+"3 0.107906 0.476629 0.024573 0.033921",
+"3 0.024395 0.462340 0.011752 0.016026"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8942238.txt",
+"sil": [
+"3 0.629546 0.422000 0.150731 0.082500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8942242.txt",
+"sil": [
+"3 0.611924 0.289000 0.187477 0.114000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8948277.txt",
+"sil": [
+"3 0.482377 0.413500 0.125609 0.063000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8948288.txt",
+"sil": [
+"3 0.681477 0.175875 0.221597 0.144250"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-8948313.txt",
+"sil": [
+"3 0.663667 0.304750 0.162730 0.077500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-9328720.txt",
+"sil": [
+"3 0.633534 0.352003 0.078606 0.062660"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-9869647.txt",
+"sil": [
+"5 0.514163 0.722588 0.070724 0.140899"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07601.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.768868 0.252342 0.215819 0.129203",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07606.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.274945 0.669912 0.084429 0.131468",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07832.txt",
+"sil": [
+"0 0.604111 0.368833 0.134549 0.148574"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00202.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.559953 0.670458 0.132404 0.258486",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00307.txt",
+"sil": [
+"0 0.472798 0.754215 0.100336 0.138571"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00547.txt",
+"sil": [
+"0 0.281949 0.780117 0.272853 0.247250"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00584.txt",
+"sil": [
+"0 0.591042 0.280319 0.030856 0.031258"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00641.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.533512 0.777619 0.181646 0.100307",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00740.txt",
+"sil": [
+"0 0.555279 0.718849 0.146929 0.162004"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00765.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.408679 0.653564 0.116102 0.152751",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00781.txt",
+"sil": [
+"0 0.516694 0.380158 0.433925 0.205740"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00864.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.418631 0.926916 0.140473 0.146168",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00868.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.593992 0.654237 0.123097 0.107394",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00900.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.042490 0.479977 0.084981 0.157278",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_01293.txt",
+"sil": [
+"0 0.318044 0.854584 0.031875 0.023578"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_01352.txt",
+"sil": [
+"0 0.850076 0.697150 0.043744 0.051485"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_01995.txt",
+"sil": [
+"0 0.608544 0.649213 0.365998 0.400397"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02164.txt",
+"sil": [
+"3 0.444408 0.122763 0.049111 0.041778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02379.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.475442 0.613056 0.026109 0.038971",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02470.txt",
+"sil": [
+"3 0.508552 0.135175 0.168779 0.270349"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02875.txt",
+"sil": [
+"0 0.447617 0.639854 0.037839 0.065719"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03137.txt",
+"sil": [
+"0 0.363466 0.565878 0.025046 0.028898"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03209.txt",
+"sil": [
+"0 0.784668 0.396296 0.142879 0.113221"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03254.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.510685 0.592657 0.081277 0.133239",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03370.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.920689 0.341073 0.144990 0.144772",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03508.txt",
+"sil": [
+"3 0.590723 0.278061 0.138704 0.100019",
+"0 0.795723 0.879332 0.107865 0.115912"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03543.txt",
+"sil": [
+"0 0.570726 0.482643 0.081148 0.059263"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03631.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.451574 0.666036 0.087154 0.086906",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_03810.txt",
+"sil": [
+"0 0.700741 0.586947 0.018239 0.025792"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_04760.txt",
+"sil": [
+"0 0.566528 0.771614 0.088093 0.089842"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_04795.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.956913 0.478319 0.085994 0.152180",
+"5"
+],
+[
+"0 0.417108 0.835121 0.144732 0.166471",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_05256.txt",
+"sil": [
+"3 0.315747 0.229399 0.062053 0.044603"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_05379.txt",
+"sil": [
+"0 0.248100 0.525232 0.047111 0.059541"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_05437.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.246166 0.466037 0.150234 0.100907",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06072.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.323668 0.625501 0.092909 0.085863",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06155.txt",
+"sil": [
+"0 0.748900 0.322712 0.045771 0.046598"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06241.txt",
+"sil": [
+"0 0.820126 0.575278 0.020398 0.032168"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06737.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.412730 0.548966 0.096986 0.104052",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_07004.txt",
+"sil": [
+"0 0.467188 0.542706 0.050477 0.051017"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_07159.txt",
+"sil": [
+"0 0.784504 0.609452 0.127747 0.098235"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_07270.txt",
+"sil": [
+"0 0.558344 0.564796 0.059529 0.063774"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_09303.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.691891 0.572772 0.130775 0.078043",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_09493.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.050379 0.736113 0.041865 0.083372",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_09619.txt",
+"sil": [
+"0 0.473580 0.357778 0.027069 0.036221"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_10451.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"0 0.765438 0.790982 0.152284 0.104653",
+"5"
+],
+[
+"0 0.195142 0.808089 0.111695 0.093860",
+"5"
+]
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss1.txt",
+"sil": [
+"3 0.211250 0.538462 0.052500 0.192308",
+"4 0.834227 0.719401 0.154219 0.553740"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss10.txt",
+"sil": [
+"3 0.485050 0.812500 0.318937 0.290000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss100.txt",
+"sil": [
+"3 0.351250 0.471239 0.112500 0.172566"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss102.txt",
+"sil": [
+"3 0.578750 0.362222 0.097500 0.217778"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss110.txt",
+"sil": [
+"3 0.212500 0.878277 0.130000 0.220974",
+"3 0.490000 0.352060 0.090000 0.127341",
+"3 0.682500 0.428839 0.100000 0.153558",
+"3 0.755000 0.797753 0.100000 0.142322",
+"3 0.830000 0.500000 0.090000 0.138577"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss113.txt",
+"sil": [
+"0 0.393485 0.684809 0.027793 0.067320"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss119.txt",
+"sil": [
+"3 0.650000 0.198962 0.030000 0.044983"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss131.txt",
+"sil": [
+"3 0.218750 0.327715 0.112500 0.183521",
+"3 0.366250 0.200375 0.097500 0.168539"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss133.txt",
+"sil": [
+"3 0.533223 0.621250 0.401993 0.347500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss184.txt",
+"sil": [
+"3 0.655000 0.161364 0.060000 0.095455",
+"3 0.673750 0.284091 0.067500 0.122727",
+"3 0.762500 0.240909 0.055000 0.090909"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss192.txt",
+"sil": [
+"3 0.503745 0.158750 0.168539 0.117500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss210.txt",
+"sil": [
+"3 0.493355 0.698750 0.375415 0.382500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss211.txt",
+"sil": [
+"3 0.525000 0.436813 0.330000 0.329670"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss216.txt",
+"sil": [
+"3 0.607500 0.228333 0.090000 0.163333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss220.txt",
+"sil": [
+"3 0.514981 0.202500 0.183521 0.115000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss228.txt",
+"sil": [
+"3 0.320598 0.643750 0.335548 0.332500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss231.txt",
+"sil": [
+"3 0.277500 0.150602 0.045000 0.092369",
+"3 0.240000 0.345382 0.045000 0.104418",
+"3 0.317500 0.303213 0.050000 0.100402",
+"3 0.398750 0.313253 0.057500 0.104418",
+"3 0.448750 0.234940 0.057500 0.092369",
+"3 0.748750 0.289157 0.042500 0.104418",
+"3 0.840000 0.253012 0.065000 0.112450",
+"3 0.945000 0.240964 0.060000 0.104418",
+"3 0.991250 0.385542 0.022500 0.080321"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss247.txt",
+"sil": [
+"3 0.315000 0.204120 0.070000 0.101124"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss256.txt",
+"sil": [
+"3 0.488750 0.173507 0.032500 0.048507",
+"3 0.562500 0.182836 0.050000 0.074627",
+"3 0.881250 0.235075 0.042500 0.059701",
+"3 0.975000 0.160448 0.050000 0.082090"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss271.txt",
+"sil": [
+"3 0.500000 0.637500 0.408638 0.390000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss283.txt",
+"sil": [
+"3 0.410299 0.661250 0.308970 0.292500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss300.txt",
+"sil": [
+"3 0.435216 0.538750 0.325581 0.282500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss306.txt",
+"sil": [
+"3 0.659468 0.627500 0.368771 0.350000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss324.txt",
+"sil": [
+"3 0.463127 0.500000 0.395280 0.385000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss329.txt",
+"sil": [
+"3 0.173750 0.198502 0.127500 0.209738",
+"3 0.173750 0.522472 0.097500 0.138577",
+"3 0.161250 0.880150 0.117500 0.187266",
+"3 0.505000 0.213483 0.130000 0.209738",
+"3 0.505000 0.882022 0.125000 0.176030",
+"3 0.840000 0.204120 0.120000 0.198502",
+"3 0.820000 0.835206 0.200000 0.307116"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss342.txt",
+"sil": [
+"3 0.548750 0.218992 0.032500 0.073643"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss344.txt",
+"sil": [
+"4 0.032154 0.250375 0.057379 0.169699"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss35.txt",
+"sil": [
+"3 0.425000 0.327451 0.190000 0.309804"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss369.txt",
+"sil": [
+"3 0.564784 0.507500 0.312292 0.320000",
+"0 0.350130 0.792779 0.174293 0.188621"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss376.txt",
+"sil": [
+"3 0.190000 0.307692 0.090000 0.180995",
+"3 0.501250 0.180995 0.047500 0.099548",
+"3 0.858750 0.352941 0.027500 0.054299",
+"3 0.908750 0.409502 0.067500 0.104072"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss400.txt",
+"sil": [
+"3 0.278750 0.640000 0.122500 0.240000",
+"3 0.473750 0.540000 0.122500 0.235556",
+"3 0.765000 0.486667 0.125000 0.226667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss407.txt",
+"sil": [
+"3 0.504983 0.668750 0.332226 0.317500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss42.txt",
+"sil": [
+"3 0.163750 0.303116 0.147500 0.192635",
+"3 0.503750 0.283286 0.132500 0.186969",
+"3 0.833750 0.286119 0.147500 0.192635",
+"3 0.160000 0.787535 0.155000 0.192635",
+"3 0.501250 0.805949 0.152500 0.206799",
+"3 0.840000 0.794618 0.150000 0.184136"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss432.txt",
+"sil": [
+"3 0.535000 0.458848 0.165000 0.300412"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss434.txt",
+"sil": [
+"3 0.578750 0.617500 0.467500 0.460000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss449.txt",
+"sil": [
+"3 0.338750 0.216535 0.057500 0.055118",
+"3 0.428750 0.160105 0.072500 0.089239",
+"3 0.700000 0.679790 0.075000 0.089239"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss457.txt",
+"sil": [
+"3 0.856250 0.336667 0.042500 0.060000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss464.txt",
+"sil": [
+"3 0.618750 0.333333 0.072500 0.113333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss473.txt",
+"sil": [
+"3 0.790000 0.460591 0.080000 0.182266"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss480.txt",
+"sil": [
+"3 0.624585 0.662500 0.365449 0.380000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss494.txt",
+"sil": [
+"3 0.475655 0.297500 0.269663 0.195000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss497.txt",
+"sil": [
+"3 0.506645 0.696250 0.275748 0.262500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss498.txt",
+"sil": [
+"3 0.255000 0.207721 0.050000 0.077206"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss50.txt",
+"sil": [
+"3 0.555000 0.337329 0.080000 0.106164",
+"3 0.610000 0.227740 0.090000 0.106164"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss504.txt",
+"sil": [
+"3 0.275748 0.582500 0.345515 0.315000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss515.txt",
+"sil": [
+"3 0.367110 0.660000 0.355482 0.330000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss552.txt",
+"sil": [
+"3 0.478750 0.277154 0.182500 0.277154"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss57.txt",
+"sil": [
+"3 0.436877 0.757500 0.202658 0.260000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss572.txt",
+"sil": [
+"3 0.313750 0.588889 0.082500 0.155556",
+"3 0.458750 0.113333 0.077500 0.146667",
+"3 0.531250 0.297778 0.092500 0.168889",
+"3 0.577500 0.166667 0.075000 0.146667",
+"3 0.723750 0.355556 0.052500 0.097778",
+"3 0.867500 0.373333 0.050000 0.097778",
+"4 0.307363 0.822532 0.166487 0.350286"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss580.txt",
+"sil": [
+"3 0.464419 0.196250 0.179775 0.107500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss585.txt",
+"sil": [
+"3 0.486250 0.431078 0.162500 0.190476"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss587.txt",
+"sil": [
+"3 0.210000 0.533654 0.075000 0.092949"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss592.txt",
+"sil": [
+"3 0.420833 0.601667 0.438333 0.446667"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss599.txt",
+"sil": [
+"3 0.471761 0.531250 0.372093 0.342500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss605.txt",
+"sil": [
+"3 0.544944 0.160000 0.101124 0.085000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss608.txt",
+"sil": [
+"3 0.543189 0.512500 0.362126 0.330000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss611.txt",
+"sil": [
+"3 0.106250 0.185393 0.047500 0.101124",
+"3 0.262500 0.273408 0.045000 0.074906",
+"3 0.402500 0.353933 0.025000 0.071161",
+"3 0.626250 0.290262 0.037500 0.071161"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss614.txt",
+"sil": [
+"3 0.514950 0.661250 0.345515 0.337500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss627.txt",
+"sil": [
+"3 0.363750 0.353333 0.077500 0.146667",
+"3 0.716250 0.697778 0.117500 0.222222"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss638.txt",
+"sil": [
+"3 0.201250 0.488636 0.137500 0.219697",
+"3 0.798750 0.522727 0.202500 0.325758"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss64.txt",
+"sil": [
+"3 0.611250 0.157778 0.007500 0.013333",
+"3 0.518750 0.173333 0.002500 0.008889",
+"3 0.542500 0.168889 0.005000 0.008889",
+"3 0.566250 0.160000 0.002500 0.008889",
+"3 0.576250 0.164444 0.002500 0.008889"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss647.txt",
+"sil": [
+"3 0.415000 0.347170 0.080000 0.128302",
+"3 0.258750 0.752830 0.207500 0.305660",
+"3 0.562500 0.688679 0.195000 0.305660",
+"3 0.621250 0.401887 0.097500 0.162264",
+"3 0.500000 0.252830 0.070000 0.113208",
+"3 0.960000 0.290566 0.080000 0.143396",
+"3 0.791250 0.556604 0.112500 0.184906"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss652.txt",
+"sil": [
+"3 0.285714 0.638750 0.372093 0.357500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss66.txt",
+"sil": [
+"3 0.586842 0.317500 0.231579 0.230000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss664.txt",
+"sil": [
+"0 0.417793 0.370274 0.176172 0.132379"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss681.txt",
+"sil": [
+"3 0.503322 0.631250 0.468439 0.392500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss696.txt",
+"sil": [
+"3 0.123750 0.416357 0.042500 0.059480"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss746.txt",
+"sil": [
+"3 0.272425 0.652500 0.352159 0.315000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss747.txt",
+"sil": [
+"3 0.470100 0.656250 0.315615 0.322500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss751.txt",
+"sil": [
+"3 0.626250 0.256554 0.032500 0.071161",
+"3 0.196250 0.269663 0.027500 0.059925"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss76.txt",
+"sil": [
+"0 0.649081 0.514934 0.067029 0.070575"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss767.txt",
+"sil": [
+"3 0.486891 0.133750 0.104869 0.087500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss773.txt",
+"sil": [
+"3 0.188750 0.297445 0.052500 0.076642",
+"3 0.573750 0.266423 0.057500 0.087591"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss774.txt",
+"sil": [
+"3 0.697500 0.256637 0.110000 0.247788",
+"4 0.393361 0.767581 0.268828 0.456137"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss78.txt",
+"sil": [
+"3 0.488372 0.708750 0.259136 0.262500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss791.txt",
+"sil": [
+"3 0.559801 0.481250 0.295681 0.357500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss793.txt",
+"sil": [
+"3 0.622924 0.527500 0.355482 0.320000"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss795.txt",
+"sil": [
+"3 0.050000 0.350000 0.055000 0.093333",
+"3 0.023750 0.881667 0.042500 0.130000",
+"3 0.250000 0.490000 0.055000 0.093333",
+"3 0.493750 0.138333 0.062500 0.076667",
+"3 0.486250 0.270000 0.067500 0.093333",
+"3 0.503750 0.423333 0.062500 0.093333",
+"3 0.367500 0.925000 0.070000 0.110000",
+"3 0.577500 0.825000 0.075000 0.110000",
+"3 0.683750 0.265000 0.062500 0.090000",
+"3 0.777500 0.260000 0.060000 0.100000",
+"3 0.938750 0.341667 0.067500 0.083333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss805.txt",
+"sil": [
+"3 0.160000 0.128889 0.130000 0.231111",
+"3 0.497500 0.144444 0.130000 0.226667",
+"3 0.822500 0.133333 0.110000 0.204444",
+"3 0.775000 0.551111 0.125000 0.240000",
+"3 0.500000 0.553333 0.125000 0.208889",
+"3 0.173750 0.524444 0.117500 0.248889",
+"3 0.177500 0.933333 0.110000 0.133333",
+"3 0.495000 0.928889 0.100000 0.142222",
+"3 0.833750 0.935556 0.142500 0.128889"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss820.txt",
+"sil": [
+"3 0.531250 0.444444 0.172500 0.373333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss849.txt",
+"sil": [
+"1 0.543221 0.072595 0.072715 0.142662"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss93.txt",
+"sil": [
+"3 0.232500 0.307116 0.055000 0.074906",
+"3 0.393750 0.322097 0.037500 0.059925",
+"3 0.566250 0.335206 0.037500 0.056180"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-12203611.txt",
+"sil": [
+"3 0.459555 0.489116 0.036925 0.128664",
+"3 0.679310 0.505065 0.044540 0.075647",
+"3 0.694181 0.549030 0.034339 0.044612",
+"3 0.166739 0.493427 0.049569 0.039871"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-12203618.txt",
+"sil": [
+"3 0.203161 0.460560 0.067241 0.055603",
+"3 0.564368 0.418642 0.045115 0.113147"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-15791521.txt",
+"sil": [
+"3 0.795329 0.483713 0.050155 0.071872"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-209230.txt",
+"sil": [
+"3 0.595558 0.227816 0.122934 0.141590"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-2670327.txt",
+"sil": [
+"3 0.333396 0.584720 0.082073 0.069592"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-3736109.txt",
+"sil": [
+"3 0.326937 0.277001 0.083333 0.096765"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-3858814.txt",
+"sil": [
+"2 0.287281 0.510828 0.293129 0.538103"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-3881814.txt",
+"sil": [
+"3 0.991341 0.161426 0.017318 0.077148",
+"3 0.022526 0.221289 0.044792 0.119531"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4423420.txt",
+"sil": [
+"3 0.346680 0.404167 0.039453 0.043750"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4888854.txt",
+"sil": [
+"3 0.490960 0.502158 0.199330 0.130804"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4888922.txt",
+"sil": [
+"3 0.526786 0.108036 0.131845 0.216071"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-5327578.txt",
+"sil": [
+"3 0.649671 0.275258 0.117011 0.137923",
+"3 0.276942 0.215813 0.079574 0.156250"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-5327588.txt",
+"sil": [
+"3 0.773786 0.255781 0.146184 0.095639"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-5789363.txt",
+"sil": [
+"3 0.268519 0.306424 0.091270 0.059772"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-6170148.txt",
+"sil": [
+"3 0.542583 0.264125 0.106167 0.146750"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-6207718.txt",
+"sil": [
+"3 0.451250 0.328083 0.145500 0.093500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-7449585.txt",
+"sil": [
+"3 0.500833 0.416750 0.026333 0.027500"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-7532006.txt",
+"sil": [
+"3 0.217167 0.499703 0.074667 0.115202",
+"3 0.426083 0.506977 0.072833 0.094121"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-8192245.txt",
+"sil": [
+"3 0.501250 0.355500 0.190500 0.116333"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-8411429.txt",
+"sil": [
+"3 0.365082 0.378054 0.160326 0.143322"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-8539780.txt",
+"sil": [
+"3 0.363244 0.432031 0.089881 0.143527",
+"3 0.652976 0.421317 0.113393 0.173884"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-9226957.txt",
+"sil": [
+"3 0.529927 0.713418 0.208003 0.166915"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-9226958.txt",
+"sil": [
+"3 0.657609 0.665156 0.080329 0.101885"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-9733764.txt",
+"sil": [
+"3 0.234301 0.462388 0.090327 0.082812",
+"3 0.427158 0.506696 0.053720 0.100446",
+"3 0.631771 0.429576 0.100149 0.115402",
+"3 0.831920 0.700112 0.081399 0.099330"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "val",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-332.txt",
+"sil": [
+"3 0.504467 0.197063 0.132280 0.056783"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "val",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-470.txt",
+"sil": [
+"3 0.444834 0.179377 0.078246 0.072512"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "val",
+"dosya": "cppe_val_ultralytics-ppe-nov2026-646.txt",
+"sil": [
+"3 0.382485 0.359452 0.090236 0.079828"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "test",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-332.txt",
+"sil": [
+"3 0.504467 0.197063 0.132280 0.056783"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "test",
+"dosya": "cppe_train_ultralytics-ppe-nov2026-470.txt",
+"sil": [
+"3 0.444834 0.179377 0.078246 0.072512"
+],
+"sinif_degistir": []
+},
+{
+"set": "kkd_dis_test_v3",
+"bolum": "test",
+"dosya": "cppe_val_ultralytics-ppe-nov2026-646.txt",
+"sil": [
+"3 0.382485 0.359452 0.090236 0.079828"
+],
+"sinif_degistir": []
+}
+]

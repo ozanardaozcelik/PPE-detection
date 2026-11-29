@@ -1,0 +1,2111 @@
+[
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07392.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.391410 0.864060 0.053130 0.121880"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07601.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.752340 0.710160 0.168750 0.137500",
+"5 0.773440 0.245700 0.195310 0.119530"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07606.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.277340 0.667970 0.089060 0.132810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_07952.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.46875 0.53359375 0.39765625 0.54921875",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_08213.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.278910 0.900000 0.078120 0.181250",
+"5 0.728910 0.884380 0.081250 0.187500"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_test_helmet_jacket_08464.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.565625 0.178125 0.3125 0.340625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00202.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.559770 0.671880 0.136720 0.259380"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00765.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.428910 0.655080 0.161720 0.154690"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00869.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.471880 0.666410 0.137500 0.100780"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_00900.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.043770 0.477340 0.087350 0.157810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_01651.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.21328125 0.103125 0.1734375 0.20625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02129.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.357810 0.795310 0.194530 0.140620",
+"0 0.715620 0.846090 0.231250 0.121880"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_02420.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.511330 0.738280 0.096090 0.099220"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_04059.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.220120 0.835940 0.089840 0.173440"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06072.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.373830 0.660940 0.125780 0.125000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06513.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.118750 0.662500 0.141990 0.129690"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06728.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.601560 0.491800 0.065630 0.095310"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_06874.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.384960 0.397850 0.121480 0.147270"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_train_helmet_jacket_07159.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.785160 0.613280 0.131250 0.100000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_09303.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.692970 0.571480 0.132810 0.078910"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "hj_valid_helmet_jacket_10444.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.128930 0.248630 0.156200 0.103910"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss100.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.536720 0.952350 0.070310 0.095300"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss104.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.403520 0.652220 0.092970 0.154570",
+"5 0.622270 0.734190 0.122660 0.121780"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss142.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.536720 0.653120 0.146880 0.225000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss321.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.095950 0.948950 0.171000 0.102100"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss400.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.245900 0.404170 0.127340 0.337500"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss50.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.550390 0.504820 0.105470 0.115630"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss580.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.305620 0.873440 0.125290 0.118750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss592.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.820310 0.577730 0.350000 0.225000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss66.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.183800 0.790620 0.201070 0.234380",
+"5 0.835530 0.575000 0.144740 0.185940"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss664.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.748190 0.265580 0.135270 0.138380"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss700.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.111110 0.414450 0.093060 0.069530"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "mask_maksssksksss715.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.682670 0.619530 0.124120 0.118750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-14252235.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.655250 0.396687 0.045833 0.041125",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-15791521.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.855739 0.478154 0.067908 0.137797",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-2886006.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.674298 0.757812 0.260684 0.154297",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4571371.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.484852 0.591592 0.125716 0.149911",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4888653.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.768006 0.292411 0.181250 0.254911",
+"0"
+],
+[
+"5 0.275893 0.145201 0.158929 0.180580",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-4888854.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.511384 0.570461 0.186607 0.149554",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-7550940.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.308337 0.615144 0.039098 0.090113",
+"0"
+],
+[
+"5 0.489553 0.663016 0.050269 0.112015",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "test",
+"dosya": "sh17_pexels-photo-8484876.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.247293 0.582712 0.037351 0.047501",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07396.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.76875 0.48203125 0.103125 0.1453125",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07476.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.847660 0.349020 0.156250 0.144920"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07518.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.081240 0.595310 0.087130 0.128910"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07527.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.614840 0.397270 0.121880 0.147660"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_07785.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.370700 0.301170 0.080470 0.106250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08210.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.388280 0.632810 0.096090 0.117190"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08246.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.319730 0.521880 0.066020 0.082810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08289.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.660940 0.628910 0.085940 0.185940"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08587.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.632030 0.290040 0.092190 0.154300"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08703.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.358200 0.565230 0.130470 0.141410"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08713.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.202930 0.222660 0.241020 0.271870"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08788.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.260940 0.619920 0.107030 0.121090"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08809.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.875200 0.344920 0.165230 0.181250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_test_helmet_jacket_08891.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.283200 0.628910 0.155470 0.089060",
+"5 0.508200 0.589450 0.157030 0.110160"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00279.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.214840 0.726560 0.099220 0.126560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00461.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.168160 0.226370 0.105080 0.160550"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00613.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.687110 0.697660 0.060160 0.050000",
+"0 0.717580 0.560550 0.101560 0.138280"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00625.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.685940 0.709380 0.095310 0.109380"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00630.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.336720 0.787500 0.100780 0.198440"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00669.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.09609375 0.39921875 0.1921875 0.2546875",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_00960.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.96171875 0.36640625 0.0765625 0.10625",
+"1"
+],
+[
+"4 0.44375 0.36171875 0.07421875 0.0625",
+"1"
+],
+[
+"4 0.5453125 0.659375 0.1390625 0.10859375",
+"1"
+],
+[
+"4 0.5828125 0.346875 0.1078125 0.1109375",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01576.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.269340 0.278710 0.066020 0.076950"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01632.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.280080 0.337110 0.136720 0.207810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_01821.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.675780 0.293550 0.081250 0.089450"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02053.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.492580 0.651170 0.167970 0.080470"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02099.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.528520 0.932030 0.161720 0.134380"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02141.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.835160 0.492190 0.101560 0.164840"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02160.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.289260 0.373630 0.119140 0.118360"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02257.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.712500 0.396480 0.201560 0.102340"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02307.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.650390 0.414840 0.097660 0.175780"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02359.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.603910 0.700000 0.084380 0.089840"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02627.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.38515625 0.33828125 0.0578125 0.075",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02726.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.335550 0.889840 0.144530 0.135940",
+"5 0.687500 0.885160 0.176560 0.192190",
+"5 0.479690 0.812300 0.115630 0.153520"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02966.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.081640 0.595310 0.088090 0.129690"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_02977.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.3640625 0.4046875 0.134375 0.2296875",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03277.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.874220 0.207420 0.068750 0.195700"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03490.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.336720 0.909380 0.204690 0.178130"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03491.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.200730 0.510940 0.174320 0.226560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03614.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.757810 0.695700 0.068750 0.086720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03738.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.529690 0.663280 0.135940 0.104690"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_03850.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.483590 0.906250 0.139060 0.168750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04020.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.675000 0.928130 0.118750 0.103120",
+"5 0.451560 0.721090 0.125000 0.107810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04062.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.154790 0.503130 0.067380 0.161720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04150.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.202340 0.303910 0.096880 0.142190"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04206.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.680470 0.253520 0.081250 0.089840"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04243.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.847660 0.349020 0.156250 0.144920"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04564.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.791410 0.285160 0.109380 0.102340"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04666.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.2875 0.4890625 0.09453125 0.19140625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04726.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.484380 0.743750 0.159370 0.128120"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04842.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.127540 0.209770 0.071680 0.194920"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04871.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.384770 0.492190 0.075780 0.089060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_04964.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.340630 0.629690 0.085160 0.182810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05044.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.334370 0.310160 0.106640 0.100780"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05180.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.721090 0.798830 0.184380 0.146090"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05185.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.675000 0.803910 0.144530 0.210940"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05333.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.516410 0.907030 0.142970 0.168750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05397.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.391600 0.193650 0.091020 0.126760"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05419.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.459370 0.509380 0.065630 0.164060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_05463.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.466800 0.603910 0.080470 0.085940",
+"0 0.407810 0.928130 0.071870 0.125000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06063.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.50234375 0.5015625 0.6203125 0.4515625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06422.txt",
+"sil": [
+"4 0.0828125 0.44296875 0.09140625 0.11015625"
+],
+"sinif_degistir": [],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06533.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.621870 0.847660 0.079690 0.176560",
+"0 0.261330 0.647660 0.074220 0.093750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06740.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.336330 0.466410 0.057810 0.095310"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06772.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.839260 0.314450 0.133980 0.157030"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_06957.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.365430 0.654690 0.147270 0.087500"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07033.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.682030 0.181540 0.164060 0.134570"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07058.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.396290 0.534380 0.079300 0.099220"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07148.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.235550 0.864060 0.061720 0.170310"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07198.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.181050 0.398050 0.091410 0.075780",
+"5 0.735160 0.390620 0.116410 0.060940"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_train_helmet_jacket_07317.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.693750 0.650000 0.053130 0.056250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_08997.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.573438 0.432812 0.378125 0.821875",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09028.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.463280 0.700780 0.141410 0.128120"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09284.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.599220 0.609380 0.103120 0.123440"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09313.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.8015625 0.3796875 0.20703125 0.27890625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09422.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.447660 0.528120 0.093750 0.062500",
+"5 0.693360 0.527730 0.090630 0.064060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09557.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.738280 0.622660 0.109380 0.126560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09582.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.691800 0.688280 0.097660 0.101560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09837.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.501560 0.451560 0.063280 0.059370"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_09867.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.298440 0.748830 0.134380 0.111720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10044.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.510940 0.819530 0.130470 0.101560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "hj_valid_helmet_jacket_10211.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.864840 0.851560 0.081250 0.093750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss132.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.147000 0.935160 0.188650 0.129690"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss148.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.301170 0.468210 0.089840 0.120270"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss18.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.298440 0.772830 0.105470 0.152220"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss182.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.489840 0.649880 0.121870 0.196720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss191.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.523830 0.382260 0.110160 0.214730"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss23.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.340820 0.829500 0.133980 0.123430",
+"5 0.315230 0.671550 0.096090 0.117150",
+"5 0.558980 0.774060 0.189840 0.230130"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss241.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.407810 0.589290 0.089060 0.369050"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss25.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.745830 0.628910 0.177080 0.196870"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss258.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.700890 0.354690 0.167410 0.164060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss28.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.453220 0.660420 0.159180 0.212500"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss326.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.571600 0.953520 0.198040 0.092970",
+"5 0.553190 0.750390 0.178400 0.214840"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss340.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.309180 0.843680 0.070310 0.163930"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss371.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.707030 0.622220 0.185940 0.450000",
+"5 0.333010 0.579860 0.202730 0.409720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss377.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.485160 0.617190 0.215620 0.271870"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss393.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.734770 0.448440 0.167970 0.104690",
+"5 0.048680 0.883590 0.097360 0.231250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss421.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.676560 0.957550 0.059370 0.084890",
+"5 0.363870 0.940280 0.062890 0.119440"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss43.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.200700 0.912500 0.129110 0.121870"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss465.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.136040 0.690630 0.146680 0.127080"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss503.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.628910 0.858230 0.140620 0.129870",
+"5 0.498440 0.807360 0.083590 0.209960"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss509.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.222710 0.829170 0.186620 0.241670"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss521.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.258010 0.752780 0.137110 0.288890",
+"5 0.822070 0.847220 0.133980 0.266670"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss56.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.490230 0.661590 0.107810 0.210770"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss563.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.469920 0.826390 0.229690 0.347220"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss642.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.549630 0.671880 0.136480 0.109380"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss653.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.238870 0.872920 0.110550 0.138890"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss677.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.780470 0.462500 0.078120 0.097920",
+"5 0.616800 0.620310 0.070310 0.091670"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss679.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.287890 0.776390 0.110940 0.236110"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss69.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.812500 0.549820 0.304690 0.355870",
+"5 0.256050 0.449730 0.298830 0.333630"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss713.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.264060 0.575760 0.155470 0.274890"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss748.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.382230 0.631940 0.163670 0.363890"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss775.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.238870 0.872920 0.110550 0.138890"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss785.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.743750 0.762820 0.096870 0.278210",
+"5 0.578520 0.852560 0.110940 0.284620"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss809.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.657420 0.868340 0.066410 0.114120"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss842.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.898440 0.746530 0.075000 0.184720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss852.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.632320 0.415620 0.142860 0.138280",
+"5 0.249120 0.890430 0.471310 0.212890"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss86.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.774610 0.946880 0.133590 0.106250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "mask_maksssksksss96.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.726560 0.679690 0.064060 0.102680"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-15579608.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.599507 0.376782 0.043311 0.060581",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6851177.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.239732 0.318353 0.049107 0.037897",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-6851182.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.690030 0.358036 0.093750 0.059325",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-8985665.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.348145 0.365307 0.049805 0.118924",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "train",
+"dosya": "sh17_pexels-photo-9622950.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.305228 0.679558 0.053873 0.045474",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_08356.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.794530 0.222460 0.237500 0.273830"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_08773.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.640625 0.115625 0.19296875 0.16015625",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_test_helmet_jacket_08797.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.624220 0.660940 0.129690 0.128120"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_00163.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.571090 0.768360 0.109380 0.099220"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_00673.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.127250 0.893750 0.097460 0.192190"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_01179.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.352730 0.413380 0.099220 0.177930"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02245.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"4 0.30546875 0.1515625 0.27890625 0.246875",
+"1"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_02796.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.226370 0.245700 0.196480 0.120700"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03409.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.647270 0.796090 0.048440 0.089060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03413.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.253320 0.618360 0.067970 0.116410"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_03768.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.505470 0.247850 0.098440 0.151560"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_05392.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.495310 0.800000 0.154690 0.081250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_train_helmet_jacket_06050.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.831450 0.224020 0.105860 0.163280"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_09349.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.308200 0.737110 0.084380 0.133590"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "hj_valid_helmet_jacket_09887.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"0 0.304690 0.748440 0.066410 0.064060"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss189.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.535940 0.323440 0.078120 0.146870"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss252.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.921090 0.667250 0.156250 0.236600"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss254.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.572660 0.879680 0.184380 0.240630",
+"5 0.914060 0.631120 0.115620 0.216140"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss268.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.514580 0.413960 0.237500 0.195510"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss334.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.585940 0.726950 0.101560 0.094190",
+"5 0.317190 0.630260 0.100780 0.102200"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss357.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.442190 0.896940 0.087500 0.206120",
+"5 0.515230 0.726060 0.075780 0.236700"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss364.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.235600 0.709020 0.083500 0.107730",
+"5 0.142480 0.895200 0.058010 0.137000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss430.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.636720 0.676040 0.140620 0.141670",
+"5 0.707810 0.584380 0.106250 0.141670",
+"5 0.378520 0.623960 0.136720 0.106250"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss582.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.585550 0.946090 0.339840 0.107810"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss607.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.346290 0.595370 0.114450 0.193000"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss731.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.479690 0.417580 0.140620 0.178910",
+"5 0.088770 0.478120 0.105270 0.136720"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "mask_maksssksksss850.txt",
+"sil": [],
+"sinif_degistir": [],
+"ekle": [
+"5 0.594530 0.634370 0.057810 0.079690",
+"5 0.137110 0.881250 0.047270 0.093750"
+]
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-16943669.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.706125 0.640874 0.100250 0.073305",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-4743932.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.558577 0.455219 0.064796 0.070354",
+"0"
+],
+[
+"5 0.403674 0.462856 0.035001 0.040731",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-5298215.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.082063 0.822123 0.038221 0.096413",
+"0"
+],
+[
+"5 0.659755 0.828662 0.035473 0.101271",
+"0"
+],
+[
+"5 0.767050 0.807922 0.045216 0.062780",
+"0"
+]
+],
+"ekle": []
+},
+{
+"set": "kkd_v3",
+"bolum": "val",
+"dosya": "sh17_pexels-photo-9227532.txt",
+"sil": [],
+"sinif_degistir": [
+[
+"5 0.256458 0.760972 0.303750 0.284167",
+"0"
+]
+],
+"ekle": []
+}
+]
