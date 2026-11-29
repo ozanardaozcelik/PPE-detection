@@ -4,7 +4,7 @@ Kaynak: https://github.com/smhsmrc/170422824_Semih_Semerci_PPE-Detection
 
 ## 1. Repoya alınanlar
 
-> Not: `modeller/referans/` altındaki referans modeller lisans dosyası olmadığı için repoda paylaşılmıyor; referans repodan indirilip oraya konabilir.
+> Not: Referans projenin modelleri (`modeller/referans/`), final raporu ve rapordan alınan görseller (`docs/referans/` altında, `demo_cikti.jpg` hariç) lisans dosyası olmadığı için açık repoda paylaşılmıyor; ekipte yerel olarak duruyor. Kaynak: referans repo.
 
 | Dosya | Açıklama |
 |---|---|
