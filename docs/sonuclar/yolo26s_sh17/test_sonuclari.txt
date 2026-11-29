@@ -1,0 +1,9 @@
+34 epochs completed in 1.736 hours.
+[34m[1mEarlyStopping: [0mTraining stopped early as no improvement observed in last 10 epochs. Best results observed at epoch 24, best model saved as best.pt.
+  TEST gloves   mAP50=0.395
+  TEST helmet   mAP50=0.561
+  TEST human    mAP50=0.874
+TEST mAP50=0.549 mAP50-95=0.349 P=0.647 R=0.557
+  TEST mask     mAP50=0.511
+  TEST vest     mAP50=0.404
+To update EarlyStopping(patience=10) pass a new patience value, i.e. `patience=300` or use `patience=0` to disable EarlyStopping.

@@ -1,0 +1,4 @@
+bölüm     HJ  MASK  SH17 |  gloves  helmet   human    mask    vest
+train   3000   597  4805 |    1697    6216   13592    2706    4724
+val      600   128   878 |     284    1145    2715     604     947
+test     600   128   903 |     336    1087    2730     457     974
