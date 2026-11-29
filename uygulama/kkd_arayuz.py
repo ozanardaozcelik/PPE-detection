@@ -45,7 +45,8 @@ AYAR_DOSYA = KAYIT / "ayarlar.json"
 IHLAL_DB = KAYIT / "ihlaller.db"
 IHLAL_KLASOR = KAYIT / "ihlaller"
 OZEL_SES = UYG / "sesler" / "ihlal.wav"
-MODEL_ADAYLARI = [KOK / "modeller" / "kkd_yolo26s_yakin_eldiven_v4.pt",
+MODEL_ADAYLARI = [KOK / "modeller" / "kkd_yolo26s_yakin_eldiven_v5.pt",
+                  KOK / "modeller" / "kkd_yolo26s_yakin_eldiven_v4.pt",
                   KOK / "modeller" / "kkd_yolo26s_yakin_eldiven_v3.pt",
                   KOK / "modeller" / "kkd_yolo26s_yakin_eldiven.pt"]
 GORSEL_UZANTI = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
